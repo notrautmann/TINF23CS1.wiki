@@ -1,5 +1,5 @@
 Persona: Karsten Stahl
-Vor- und Nachname: Julia Meier (fiktiv)
+Vor- und Nachname: Karsten Stahl (fiktiv)
 Tätigkeit/Arbeitsrolle: UX/UI-Designerin
 Familienstand: Ledig
 Alter: 31 Jahre
