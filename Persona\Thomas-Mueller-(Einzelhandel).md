@@ -22,3 +22,5 @@ Pragmatisch – wenn das Produkt ihm nachweislich hilft, Zeit oder Kosten zu spa
 
 Einstellung zu Technologie:
 Technologie gegenüber aufgeschlossen, solange sie praxisnah und leicht verständlich ist. Er bevorzugt Lösungen, die ihn in seinem stressigen Alltag entlasten und keine lange Einarbeitung benötigen. Skeptisch bei zu viel „Technik-Schnickschnack“.
+
+![image](https://github.com/user-attachments/assets/8c147bba-13e6-4e8a-b47b-013208ed54d6)
