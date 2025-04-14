@@ -18,6 +18,11 @@ Wünsche:
 * Einfache Anleitungen und Hilfen im System, um Fehler zu vermeiden.
 * Transparenz über Arbeitsabläufe und klare Kommunikation mit dem Team.
 
+Einstellung zum Produkt:
+
+* Neugierig auf digitale Tools, die den Alltag erleichtern können.
+* Erwartet, dass das System modern ist und Spaß macht zu nutzen.
+
 Ausbildung/Wissen:
 
 * Abitur mit Schwerpunkt Wirtschaft.
