@@ -1,4 +1,4 @@
-* Name: Philipp Reinelt
+* Name: Julien King
 * Alter: 53
 * Tätigkeit: Wartung der Systeme (Kassen, PC, ...)
 * Ausbildung: Fachinformatiker für Systemintegration
