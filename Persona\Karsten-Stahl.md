@@ -1,4 +1,4 @@
-Persona: Julia Meier
+Persona: Karsten Stahl
 Vor- und Nachname: Julia Meier (fiktiv)
 Tätigkeit/Arbeitsrolle: UX/UI-Designerin
 Familienstand: Ledig
