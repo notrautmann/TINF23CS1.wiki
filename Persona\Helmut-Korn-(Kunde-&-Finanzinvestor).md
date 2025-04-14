@@ -2,8 +2,8 @@
 
 # Ziele: 
 * Möchte morgens gezielt sehen, welches Brot bereits ausverkauft ist
-* Besteht auf klare Auszeichnung von Inhaltsstoffen (Allergien, Zusatzstoffe
-* Kann sich vorstellen, in ein ERP Start-Up zu investieren
+* Besteht auf klare Auszeichnung von Inhaltsstoffen (Allergien, Zusatzstoffe)
+* Kann sich vorstellen, in IT-Start-Ups zu investieren
 
 # IT-Kenntnisse:
 * Solide Grundkenntnisse, nutzt Tablet und Smartphone
