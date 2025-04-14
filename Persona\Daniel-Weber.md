@@ -1,5 +1,5 @@
 Persona: Daniel Weber
-Vor- und Nachname: Daniel Weber (fiktiv)
+Vor- und Nachname: Daniel Weber (Entwickler)
 
 Tätigkeit/Arbeitsrolle: Senior Softwareentwickler
 
