@@ -1,7 +1,10 @@
 Persona: Karsten Stahl
-Vor- und Nachname: Karsten Stahl (fiktiv)
+Vor- und Nachname: Karsten Stahl 
+
 Tätigkeit/Arbeitsrolle: Mucki-Mann
+
 Familienstand: Ledig
+
 Alter: 31 Jahre
 
 Ziele:
