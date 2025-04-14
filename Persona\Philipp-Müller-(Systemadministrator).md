@@ -2,5 +2,5 @@
 * Alter: 53
 * Tätigkeit: Wartung der Systeme (Kassen, PC, ...)
 * Ausbildung: Fachinformatiker für Systemintegration
-* IT-Kenntnisse: Apple Specialist, Netzwerk-Experte
+* IT-Kenntnisse: Apple Spezialist, Netzwerk-Experte
 
