@@ -6,5 +6,6 @@ Ziele:
 * Möglichst wenig manuelle Kommunikation, viel Automatisierung
 * Direkte Rückmeldung bei Schwierigkeiten
 * automatisierte, elektronische Rechnungserstellung
+
 Fachwissen: vertraut mit Warenwirtschaftssystemen, nutzt dafür mobile Apps
  
