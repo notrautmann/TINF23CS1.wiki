@@ -1,7 +1,11 @@
 Name: Max Schneider
+
 Tätigkeit/Arbeitsrolle: Auszubildender Bäcker im zweiten Lehrjahr
+
 Familienstand: Ledig
+
 Alter: 21 Jahre
+
 Ziele:
 
 * Die Grundlagen des Bäckerhandwerks meistern und die Ausbildung erfolgreich abschließen.
