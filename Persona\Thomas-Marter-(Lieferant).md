@@ -1,5 +1,7 @@
 Arbeitsrolle: selbstständiger Lieferant von Waren für Bäckereibetriebe
+
 Alter: 51
+
 Ziele:
 * effiziente, zuverlässige Planung der Lieferungen
 * Klare Bestellübersicht mit Artikelnummern, Mengen und Lieferterminen
