@@ -5,7 +5,7 @@ Familienstand: Ledig
 Alter: 31 Jahre
 
 Ziele:
-Intuitive und benutzerfreundliche Designs entwickeln. Enge Zusammenarbeit mit Entwicklern, um die Designvision technisch umzusetzen. Nutzerfeedback effektiv in Designprozesse einbinden.
+Detect and Protect
 
 Wünsche:
-Klare Kommunikation im Team und transparente Anforderungen. Zugang zu modernen Design-Tools und regelmäßigen Usability-Tests. Wertschätzung ihrer Designentscheidungen im Entwicklungsprozess.
+Mehr Sicherheit für alle !
