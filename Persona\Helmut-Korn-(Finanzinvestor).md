@@ -14,4 +14,5 @@
 * Persönlicher Bezug zur Bäckerei („Die sollen wissen, dass ich das Dinkel-Sauerteigbrot meine, nicht das mit Körnern!“)
 * Überblick über neue Produkte
 
-![image](https://github.com/user-attachments/assets/bcf1faaa-378b-4a98-81a3-c06643652517)
+![image](https://github.com/user-attachments/assets/f1cdcdab-4028-488c-beaf-567dd10455f9)
+
