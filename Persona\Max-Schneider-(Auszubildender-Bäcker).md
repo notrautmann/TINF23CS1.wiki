@@ -1,4 +1,5 @@
 Name: Max Schneider
+![image](https://github.com/user-attachments/assets/26d457fd-f2d4-4c31-b4b2-186227dc187e)
 
 Tätigkeit/Arbeitsrolle: Auszubildender Bäcker im zweiten Lehrjahr
 
