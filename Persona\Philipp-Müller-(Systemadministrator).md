@@ -1,0 +1,6 @@
+* Name: Philipp Müller
+* Alter: 53
+* Tätigkeit: Wartung der Systeme (Kassen, PC, ...)
+* Ausbildung: Fachinformatiker für Systemintegration
+* IT-Kenntnisse: Apple Specialist, Netzwerk-Experte
+
