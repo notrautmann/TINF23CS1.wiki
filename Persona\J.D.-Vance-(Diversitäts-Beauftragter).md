@@ -18,4 +18,7 @@ J.D. Vance verfügt über fundierte IT-Kenntnisse, die ihm täglich in seinem Ar
 - **Kommunikations- und Kollaborationstools:** Signal-Gruppen etc
 
 ## Wünsche
-- Klar definierte Arbeitsziele und angenehme Atmosphäre
+- angenehme Atmosphäre
+- erwartet ein klares "Dankeschön" von den Mitarbeiter
+
+![](https://gizmodo.com/app/uploads/2025/03/NightmareVance.jpg)
