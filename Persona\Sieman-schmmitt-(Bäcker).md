@@ -2,8 +2,7 @@
 
 **Name:** Sieman  
 **Alter:** 41 Jahre  
-**Beruf:** Bäcker  
-**Wohnort:** *(Unter der Brücke)*  
+**Beruf:** Bäcker    
 **Berufserfahrung:** Über 20 Jahre in der Bäckerei  
 **Spezialität:** Frisches Sauerteigbrot und handgemachte Croissants  
 **Lieblingszutat:** Liebe zum Handwerk und ein Hauch Zimt  
