@@ -12,4 +12,5 @@ Detect and Protect
 
 Wünsche:
 Mehr Sicherheit für alle !
-![ChatGPT Image 14  Apr  2025, 14_32_14](https://github.com/user-attachments/assets/0e5ce342-c877-4cb1-9f5b-9af2c0d200d5)
+
+![ChatGPT Image 14  Apr  2025, 14_38_48](https://github.com/user-attachments/assets/3299298a-e80f-46ff-8ae2-ec19395970ba)
