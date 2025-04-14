@@ -1,6 +1,6 @@
 Persona: Karsten Stahl
 Vor- und Nachname: Karsten Stahl (fiktiv)
-Tätigkeit/Arbeitsrolle: UX/UI-Designerin
+Tätigkeit/Arbeitsrolle: Mucki-Mann
 Familienstand: Ledig
 Alter: 31 Jahre
 
