@@ -1,4 +1,4 @@
-## Annahmen:
+## Annahmen
 * Gründen eine neue Bäckerei(-Kette)
 * eine Filiale
 * Inhabergeführt ([Thomas Becker](https://github.com/notrautmann/TINF23CS1/wiki/Persona%5CThomas-Becker-(B%C3%A4ckereibesitzer)))
