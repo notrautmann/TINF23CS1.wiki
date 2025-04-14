@@ -1,7 +1,8 @@
 Name: Hans Bauer \
+Beruf: Bauarbeiter \
+Ausbildung: keine \
 Alter: 44 Jahre \
 Familienstand: Ledig \
-Ausbildung: keine \
 Hobbys: Grillen & Bier \
 IT-Kenntnisse: - \
-Ziele: Feiern
+Ziele: Geld verdienen, Leben genießen
