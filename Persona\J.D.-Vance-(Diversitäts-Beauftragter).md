@@ -13,8 +13,8 @@ J.D. Vance ist in der HR-Abteilung als Diversitäts-Beauftragter tätig
 ## IT-Kenntnisse
 
 J.D. Vance verfügt über fundierte IT-Kenntnisse, die ihm täglich in seinem Arbeitsalltag unterstützt:
-- **Office-Anwendungen:**
-- **HR-Software:** Erfahrung mit gängigen HR-Informationssystemen wie SAP SuccessFactors, Personio und Workday
+- **Office-Anwendungen**
+- **HR-Software** Erfahrung mit gängigen HR-Informationssystemen wie SAP SuccessFactors, Personio und Workday
 - **Kommunikations- und Kollaborationstools:** Signal-Gruppen etc
 
 ## Wünsche
