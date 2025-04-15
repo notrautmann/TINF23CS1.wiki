@@ -1,6 +1,6 @@
 ### Frontend:
 #### Ideal:
-* Badge scanner
+* Pass Scanner
 * (optional: screen der heutige Arbeitszeit anzeigt)
 #### realistisch für Projekt
 * UI mit Namen und einchecken oder auschecken Feld
@@ -13,7 +13,7 @@
 
 ### DB in/out Anforderungen:
 * Checkout Tabelle mit Datum+Uhrzeit
-* Benutzer Tabelle (Badge-ID + Mitarbeiter ID + Mitarbeiter Name)
+* Benutzer Tabelle (Pass-ID + Mitarbeiter ID + Mitarbeiter Name)
 * Check-In Tabelle mit Datum+Uhrzeit
 * Zugriff auf alle Tabellen
 
