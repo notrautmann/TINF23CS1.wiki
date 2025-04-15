@@ -34,7 +34,6 @@
 ## Benötigte Informationen im System
 - Kundendaten (für geschäftskunden) 
 - Produktdaten (Preis, Produktliste ...)
--
 
 # Berechtigungskonzept
 
