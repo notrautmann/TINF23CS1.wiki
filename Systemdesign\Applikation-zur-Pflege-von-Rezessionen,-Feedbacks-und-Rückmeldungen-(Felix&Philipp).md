@@ -26,3 +26,6 @@
 - Feedback-Informationen persistent speichern -> Datenbank
 - Feedback-Informationen für andere Prozesse abrufbar machen -> API
 - Graphische Benutzeroberflächen
+
+### Kaufenden-/Verkaufendenansicht(*innen)
+![image](https://github.com/user-attachments/assets/cab16d71-7fd0-40de-a1ad-33bf9035856a)
