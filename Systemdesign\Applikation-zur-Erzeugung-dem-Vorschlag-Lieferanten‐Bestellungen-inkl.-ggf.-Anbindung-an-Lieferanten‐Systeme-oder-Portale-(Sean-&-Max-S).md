@@ -10,7 +10,7 @@
     * [Benutzer- und Rollensystem 👥](#benutzer--und-rollensystem-)
     * [Produktpflege 💅](#produktpflege-)
     * [Systemübergreifende Kompatibilität 🗺](#systemübergreifende-kompatibilität-)
-  * [🤡 Entwicklungsaufwand](#🤡-entwicklungsaufwand)
+  * [🤡 Entwicklungsaufwand](#-entwicklungsaufwand)
 * [🚸 Low-Level](#-low-level)
   * [Technische Funktionen der Anforderungen](#-technische-funktionen-der-anforderungen)
     * [Bestellungen erzeugen/generieren 📓](#bestellungen-erzeugengenerieren-)
