@@ -39,5 +39,3 @@
 |Kassenabschluss / Tagesabschluss | Summe Bar / Karte, Differenz, Stornos
 |Mitarbeiter-Erfassung | Login / Logout-Zeitpunkt, Kassen-ID
 
-
-
