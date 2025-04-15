@@ -10,4 +10,15 @@
 - Jeder Feedback-Eintrag muss in Detail einsehbar sein
 # Umsetzung
 ## Ansichten
+### Input
+- Nur eine Ansicht, die Selbe für Kunden und Mitarbeiter
+- Irgendwie auf eigene Bestelliung beziehen (Code auf dem Bon?)
+- Generelles Feedback mit Smileys
+- Detailiertes Feedback über einzelne Items als Drop-Down mit vorgefertigten Auswahlmöglichkeiten
+### Einsicht
+- Filter View
+  - Datum
+  - Inhalt der Bestellung
+- Detail View
+  - Alle Details der Bestellung
 ## Schnittstellen
