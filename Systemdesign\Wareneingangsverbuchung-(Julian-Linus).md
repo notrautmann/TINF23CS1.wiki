@@ -5,6 +5,7 @@
 * Lagerbestand
 ### Extern
 * Bluetooth Barcode Scanner 150€ https://www.barcodescanner.de/Barcodescanner-Casper-BCS200/101528
+* Computer mit Tastatur (IT-Dienstleister)
 
 ## Workflow
 ```mermaid
