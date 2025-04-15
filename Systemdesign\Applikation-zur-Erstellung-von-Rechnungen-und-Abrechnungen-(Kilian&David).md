@@ -24,7 +24,7 @@
 ## Ausgabedaten (Output)
 - Fertige Rechnung
 
-# Benötigte Informationen im System
+## Benötigte Informationen im System
 
 # Berechtigungskonzept
 
