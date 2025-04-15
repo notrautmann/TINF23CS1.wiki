@@ -9,12 +9,12 @@
 - Alle Feedback-Einträge müssen filterbar und übersichtlich in einer Liste einsehbar sein
 - Jeder Feedback-Eintrag muss in Detail einsehbar sein
 # Umsetzung
-## Ansichten
-### Input-Ansicht
+## View
+### Input-View
 - Nur eine Ansicht, die Selbe für Kunden und Mitarbeiter
 - Irgendwie auf eigene Bestellung beziehen (Code auf dem Bon?)
 - Generelles Feedback mit Smileys zu vorgefertigten Kategorien mit optionalem Kommentartext
-### Auslese-Ansicht
+### Auslese-View
 - Filter View
   - Datum
   - Inhalt der Bestellung
