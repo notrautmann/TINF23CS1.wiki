@@ -1,3 +1,11 @@
+## Requirements
+### Daten im System
+* Zutaten mit EAN
+* Bestellungen (erwartete Ware)
+* Lagerbestand
+### Extern
+* Bluetooth Barcode Scanner 150€ https://www.barcodescanner.de/Barcodescanner-Casper-BCS200/101528
+
 ## Workflow
 ```mermaid
 flowchart TD;
@@ -25,8 +33,3 @@ flowchart TD;
     accept-->stock;
     accept-->order;
 ```
-
-## Requirements
-
-## Extern
-* Bluetooth Barcode Scanner 150€ https://www.barcodescanner.de/Barcodescanner-Casper-BCS200/101528
