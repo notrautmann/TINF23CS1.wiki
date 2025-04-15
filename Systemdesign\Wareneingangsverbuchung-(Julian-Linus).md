@@ -36,3 +36,5 @@ flowchart TD;
     accept-->stock;
     accept-->order;
 ```
+## UI Wireframes
+![image](https://github.com/user-attachments/assets/851cbec4-bd98-4f14-9c24-d5897cc06cd1)
