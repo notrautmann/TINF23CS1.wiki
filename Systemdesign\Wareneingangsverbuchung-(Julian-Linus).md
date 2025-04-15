@@ -1,6 +1,6 @@
 ## Workflow
 ```mermaid
-flowchart TD;
+flowchart LR;
     start[Warenanlieferung];
     check{Barcode vorhanden und lesbar?}
     scan[Scan];
