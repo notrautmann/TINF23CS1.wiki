@@ -11,6 +11,8 @@
 
 # UI/UX Mockup
 
+# Technische Umsetzung
+
 # Weitere Überlegungen
 
 # Verknüpfungen mit anderen Modulen
