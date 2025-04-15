@@ -1,15 +1,11 @@
 # Funktionsumfang der Applikation
 
-1. Rechnungserstellung
-* Automatische Rechnungserstellung
-* Vorbestellungsrechnungen
-2. Abrechnungsfunktionen
-* Tagesabschluss
-3. Export- und Reportingfunktionen
-* Exportmöglichkeiten für den Steuerberater
-* Rechnungsübersichten
-* Umsatzanalyse
-4. Schnittstelle mit anderen Systemkomponenten
+| Kernfunktion  | Funktionen |
+| ------------- | ------------- |
+| Rechnungserstellung  | Automatische Rechnungserstellung <br> Vorbestellungsrechnungen  |
+| Abrechnungsfunktionen  | Tagesabschluss  |
+| Export- und Reporting  | Exportmöglichkeiten für den Steuerberater <br> Rechnungsübersichten <br> Umsatzanalyse  |
+| Schnittstelle mit anderen Systemkomponenten  |   |
 
 # Stakeholder & Anforderungen
 
