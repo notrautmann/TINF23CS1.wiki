@@ -42,3 +42,14 @@ Button: Fehler beheben & neu verarbeiten.
 | Datei-Upload             | PDF, XRechnung, ZUGFeRD      |
 | Externe API-Schnittstellen | JSON, XML                   |
 
+## Komponentendetailbeschreibung
+
+Datei-Import:
+
+E-Rechnungsparser:
+
+PDF-Dokument-Parser:
+
+Validierungslogik:
+
+Datenübergabe:
