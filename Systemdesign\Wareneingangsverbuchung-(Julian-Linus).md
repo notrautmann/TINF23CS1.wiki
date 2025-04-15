@@ -2,17 +2,27 @@
 ### Daten im System
 * Zutaten mit EAN
 * Bestellungen (erwartete Ware)
+    * Einem Lieferanten zugewiesen
+    * Zutaten inklusive Menge
 * Lagerbestand
 ### Extern
 * Bluetooth Barcode Scanner 150€ https://www.barcodescanner.de/Barcodescanner-Casper-BCS200/101528
 * Computer mit Tastatur (IT-Dienstleister)
+
+## UI Funktionen
+1. Auswahl Lieferant / Bestellung
+    * Lieferant / Bestellung soll auf Basis des Namen, Bestell-Nr. oder der EAN eines gelieferten Produktes gesucht und ausgewählt werden, damit die Wareneingänge der korrekten Bestellung zugeordnet werden.
+
+2. Manuelle Buchung
+    * Suche & Auswahl der Ware (Zutat) in der Bestellung über Name, EAN oder aus Liste der gesamten Bestellung
+
 
 ## Workflow
 ```mermaid
 flowchart TD;
     start[Warenanlieferung];
     vendor[Auswahl Bestellung im UI];
-    check{Barcode vorhanden und lesbar?}
+    check{Barcode mit EAN vorhanden und lesbar?}
     scan[Scan];
     manual[Manuelle Eingabe UI];
     scanInterface[Schnittstelle Applikation];
