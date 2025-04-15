@@ -114,3 +114,6 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
 **Externe Schnittstellen**:
 * Exportfunktionen für PDF, CSV, JSON, Excel durch Drittanbieter App
 * API-Schnittstellen von Lieferanten (**Sie** stellen bereit)
+
+## 👙 Bonus-Content
+Video-Vorführung einer ersten Version der Bestellsoftware: [Link](https://www.youtube.com/watch?v=xvFZjo5PgG0)
