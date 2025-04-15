@@ -1,4 +1,4 @@
-## grundlegende Anforderungen
+## Grundlegende Anforderungen
 
 * Bestellungen einpflegen können
 
@@ -21,4 +21,5 @@ Webanwendung
 * Produkte mit Anzahl auswählen können
 
 ### Mock-UI
+![Bestellungen drawio](https://github.com/user-attachments/assets/071d5348-19ec-48fb-8ffa-df9ed143478c)
 
