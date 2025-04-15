@@ -4,7 +4,11 @@
 * Bestellungen (erwartete Ware)
     * Einem Lieferanten zugewiesen
     * Zutaten inklusive Menge
-* Lagerbestand
+
+### Verbindung im System
+* Bestellung: ausstehende Ware aktualisieren
+* Lagerbestand: pro Zutat erhöhen
+
 ### Extern
 * Bluetooth Barcode Scanner 150€ https://www.barcodescanner.de/Barcodescanner-Casper-BCS200/101528
 * Computer mit Tastatur (IT-Dienstleister)
