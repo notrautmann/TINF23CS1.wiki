@@ -1,55 +1,40 @@
-### Systemkomponenten – Übersicht
+# Systemkomponenten – Übersicht
 
-| Komponente                                     | Make / Buy                           | Anmerkung                                                                                      |
-|-----------------------------------------------|--------------------------------------|------------------------------------------------------------------------------------------------|
-| Datei-Import Upload aus Systemkomponte 10 via API Aufruf              | Buy (Standard-Lösung oder Mailparser/Upload-Service) | Viele fertige Lösungen verfügbar (z.B. Microsoft Power Automate, Mailparser.io)                |
-| E-Rechnungs-Parser (XRechnung / ZUGFeRD)      | Buy                                  | Open-Source- oder Lizenzlösungen (z.B. Mustache XRechnung Parser, ecosio, Billwerk+)          |
-| PDF-Dokument-Parser(OCR)             | Buy                                  | OCR-Lösungen z.B. Tesseract, Abbyy, Azure Form Recognizer                                     |
-| Validierungs-Logik (Pflichtfelder, Steuern, IBAN, Zahlungsziel) | Eigenentwicklung                    | Spezifisch für euer Unternehmen, daher selbst entwickeln.                                      |
-| Datenübergabe an eine Datenbank     | Eigenentwicklung / Anpassung         | Schnittstelle auf euer Zielsystem, meist proprietär.                                           |
+Verwende PHP (zugferd library gibt es nur für PHP)
 
-### User Interface – Mockup / Funktionalitäten
+## Datenbank
+- SQL Tabelle "invoices"
+- invoices als Zeilen
+- Spalten:
+    - invoiceId (primary key)
+    - supplierName
+    - supplierAddress
+    - companyName
+    - companyAdrdress
+    - invoiceDate
+    - invoiceNumber
+    - description
+    - quantity
+    - unitPrice
+    - totalPrice
+    - VAT
+    - paymentTerms
 
-Startseite: Rechnungsübersicht
-(⚠️ Nur Funktionalitäten, kein Design!)
-| Spalte                   | Inhalt                                |
-|---------------------------|----------------------------------------|
-| Name und Adresse des Lieferanten           | Automatisch ausgelesen                |
-| Name und Adresse des Unternehmens          | Automatisch ausgelesen
-| Rechnungsnummer (eindeutige Kennung)       | Automatisch ausgelesen                |
-| Rechnungsdatum            | Automatisch ausgelesen                |
-| Beschreibung der gelieferten Waren oder Dienstleistungen | Automatisch ausgelesen |
-| Menge und Einzelpreis der Waren oder Dienstleistungen   | Automatisch ausgelesen |
-| Betrag                    | Automatisch ausgelesen                |
-| Status                    | Erfolgreich / Fehler / In Bearbeitung |
-| Fehlerdetails (bei Fehler)| Link zu Fehlerbeschreibung            |
+## APIs
 
-## Detailansicht einer Rechnung:
+### Mail Input
+- verwendet von SMTP Regel + mailparser (mailparser.io, Microsoft Power Automate)
+- kein Auth (nur Import, Rechnungsprogramm(10) für Legitimitätschecks verantwortlich)
+- e-Rechnung Parser (github.com/horstoeko/zugferd.git)
+- Validierung (haben Felder gültige Werte) (Whitelist Checks im Rechnungsprogramm(10))
+- (evtl.) Aktualisierungs-API Aufruf Rechnungsprogramm (10)
 
-Eingelesene Felder: Rechnungsnummer, Lieferant, Betrag, Zahlungsziel, IBAN.
+### Manuelle Rechnungserstellung
+- könnte evtl. auch als direkter SQL Aufruf von der Applikation gemacht werden
+- REST API '{"invoiceId": "", "supplierName": "", "supplierAddress": "", "companyName": "", ...}'
+- SQL Aufruf um invoice zu erstellen
 
-Ursprüngliches Dokument (PDF / XML) als Download / Vorschau.
-
-Manuelle Korrektur möglich.
-
-Button: Fehler beheben & neu verarbeiten.
-
-### Eingaben / Datenquellen
-
-| Quelle                  | Format                       |
-|--------------------------|-------------------------------|
-| E-Mail-Postfach          | PDF, XRechnung (XML)         |
-| Datei-Upload             | PDF, XRechnung, ZUGFeRD      |
-| Externe API-Schnittstellen | JSON, XML                   |
-
-## Komponentendetailbeschreibung
-
-Datei-Import:
-
-E-Rechnungsparser:
-
-PDF-Dokument-Parser:
-
-Validierungslogik:
-
-Datenübergabe:
+### Rechnungsbegleichung
+- REST API '{"invoiceId": ""}'
+- invoice von DB holen
+- payment provider (stripe ?)
