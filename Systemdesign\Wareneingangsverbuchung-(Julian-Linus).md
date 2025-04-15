@@ -56,6 +56,5 @@ flowchart TD;
 ![image](https://github.com/user-attachments/assets/851cbec4-bd98-4f14-9c24-d5897cc06cd1)
 
 ### Buchung Ware
-![image](https://github.com/user-attachments/assets/4ab6f473-3e1e-42e4-b0db-906c11b3e815)
-
+![image](https://github.com/user-attachments/assets/95461bb1-3fce-4353-b432-1558bc25465a)
 
