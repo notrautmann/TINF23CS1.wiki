@@ -13,13 +13,15 @@
 
 # Lösungskonzept
 
-# Eingangsdaten (Input)
+# Datenfluss
+
+## Eingangsdaten (Input)
 - Empfänger / Kunde 
 - Material/ Produkte ( Welches Produkt, Stückzahl)
 - Rabatte und Skonto
 - Preis 
 
-# Ausgabedaten (Output)
+## Ausgabedaten (Output)
 - Fertige Rechnung
 
 # Benötigte Informationen im System
