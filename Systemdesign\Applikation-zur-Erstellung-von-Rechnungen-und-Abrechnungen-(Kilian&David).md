@@ -9,6 +9,13 @@
 
 # Stakeholder & Anforderungen
 
+| Stakeholder  | Anforderungen |
+| ------------- | ------------- |
+| Bäckereibesitzer  | Kassenabrechnung und Tagesabschlüsse <br> Einblick in Finanzflüsse und ausstehende Rechnungen  |
+| Kassierer  | Integration mit Kassensystem für direkte Rechnungserstellung <br> Erfassung von Vorbestellungen mit direkter Rechnungsstellung |
+| Kunde  | Unterscheidung zwischen Endkunden und B2B-Kunden  |
+| Steuerberater  | Einblick in relevante Finanzdaten <br> Datenexporte für steuerliche Zwecke  |
+
 # Datenfluss
 
 ## Eingangsdaten (Input)
