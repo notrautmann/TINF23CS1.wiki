@@ -44,6 +44,6 @@ Die Applikation soll Lagerbewegungen (Warenein- und -ausgänge, Umlagerungen, In
 
 * Anpassung der Lagerbestände in Echtzeit
 
-## Mochup
+## Mockup
 
 ![Top 3](https://github.com/user-attachments/assets/047d5983-42df-409b-93b5-d3097a0c8cfc)
