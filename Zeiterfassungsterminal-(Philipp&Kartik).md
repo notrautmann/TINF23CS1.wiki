@@ -1,9 +1,10 @@
 ### Frontend:
-* Touchscreen mit Namen
-* touchscreen
-* einfach Namen auswählen, dann auf einchecken drücken
-* gilt auch für auschecken
-* verification via. Fingerprint oder auf Vertrauensbasis
+#### Ideal:
+* Badge scanner
+* (optional: screen der heutige Arbeitszeit anzeigt)
+#### realistisch für Projekt
+* UI mit Namen und einchecken oder auschecken Feld
+* Authentifizierung hier aus Vertrauensbasis
 * (optional:  zeige bei Checkout heutige Arbeitszeit an)
 ### Backend
 * Wenn Check-In erkannt schicke Datum + Uhrzeit zu DB
