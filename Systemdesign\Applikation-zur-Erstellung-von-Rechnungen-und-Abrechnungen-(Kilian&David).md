@@ -16,15 +16,25 @@
 # Datenfluss
 
 ## Eingangsdaten (Input)
-- Empfänger / Kunde 
+- Aussteller der Rechnung 
+- Empfänger der Rechnung  (optional)
 - Material/ Produkte ( Welches Produkt, Stückzahl)
 - Rabatte und Skonto
 - Preis 
+- Ausstellungsdatum 
+
 
 ## Ausgabedaten (Output)
 - Fertige Rechnung
+- Finanzdaten export 
+- Rechnungsdokumente 
+- Steuerrelevante exporte 
+- Zusammenfassung für den Bäcker besitzer 
 
 ## Benötigte Informationen im System
+- Kundendaten (für geschäftskunden) 
+- Produktdaten (Preis, Produktliste ...)
+-
 
 # Berechtigungskonzept
 
