@@ -10,11 +10,11 @@
 - Jeder Feedback-Eintrag muss in Detail einsehbar sein
 # Umsetzung
 ## Ansichten
-### Input
+### Input-Ansicht
 - Nur eine Ansicht, die Selbe für Kunden und Mitarbeiter
 - Irgendwie auf eigene Bestellung beziehen (Code auf dem Bon?)
 - Generelles Feedback mit Smileys zu vorgefertigten Kategorien mit optionalem Kommentartext
-### Einsicht
+### Auslese-Ansicht
 - Filter View
   - Datum
   - Inhalt der Bestellung
