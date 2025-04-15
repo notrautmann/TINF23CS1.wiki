@@ -1,5 +1,28 @@
 > Von Sean Ziegler & Maximilian Schildt
-# 📄 Bestellportal 
+# 📄 Bestellportal
+## 📚 Inhaltsverzeichnis
+* [🔝 High-Level](#-high-level)
+  * [Anforderungen an die Umsetzung](#anforderungen-an-die-umsetzung)
+    * [Bestellungen erzeugen/generieren 📓](#bestellungen-erzeugengenerieren)
+    * [Bestellvorschläge generieren 🤖](#bestellvorschläge-generieren)
+    * [Bestellungen an Lieferanten schicken 📦](#bestellungen-an-lieferanten-schicken)
+    * [Bestellungsmanagement 👣](#bestellungsmanagement)
+    * [Benutzer- und Rollensystem 👥](#benutzer--und-rollensystem)
+    * [Produktpflege 💅](#produktpflege)
+    * [Systemübergreifende Kompatibilität 🗺](#systemübergreifende-kompatibilität)
+  * [🤡 Entwicklungsaufwand](#🤡-entwicklungsaufwand)
+* [🚸 Low-Level](-low-level)
+  * [Technische Funktionen der Anforderungen](#-technische-funktionen-der-anforderungen)
+    * [Bestellungen erzeugen/generieren 📓](#bestellungen-erzeugengenerieren-)
+    * [Bestellvorschläge generieren 🤖](#bestellvorschläge-generieren-)
+    * [Bestellungen an Lieferanten schicken 📦](#bestellungen-an-lieferanten-schicken-)
+    * [Bestellungsmanagement 👣](#bestellungsmanagement-)
+    * [Benutzer- und Rollensystem 👥](#benutzer--und-rollensystem-)
+    * [Produktpflege 💅](#produktpflege-)
+    * [Systemübergreifende Kompatibilität 🗺](#systemübergreifende-kompatibilität-)
+* [🆘 Drittanbieterkomponenten](#-drittanbieterkomponenten)
+* [👙 Bonus-Content](#-bonus-content)
+
 ## 🔝 High-Level
 ### 💡 Anforderungen an die Umsetzung
 * [Bestellungen erzeugen/generieren](#bestellungen-erzeugengenerieren-)
