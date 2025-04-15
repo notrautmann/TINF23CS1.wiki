@@ -29,3 +29,6 @@
 
 ### Kaufenden-/Verkaufendenansicht(*innen)
 ![image](https://github.com/user-attachments/assets/cab16d71-7fd0-40de-a1ad-33bf9035856a)
+### Adminpanel
+![image](https://github.com/user-attachments/assets/46467a0a-5434-4ba7-b014-ae7199f1a336)
+
