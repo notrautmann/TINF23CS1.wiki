@@ -32,7 +32,7 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
 ## 🚸 Low-Level
 ### 🖥 Technische Funktionen der Anforderungen
 > _Kursiver Text_ zeigt, dass die Umsetzung Schnittstellen von außen benötigt (z.B. API der Lieferanten).
-#### Bestellungen erzeugen/generieren
+#### Bestellungen erzeugen/generieren 📓
 * Formular zur Bestellung von Produkten mit folgenden Daten:
   * Zu bestellendes Produkt (ggf. über Produktnummer aus dem Lagerbestand)
   * Menge des zu bestellenden Produkts (je nach Produkttyp in Liter, Packungen, Stück, ...)
@@ -48,7 +48,7 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
   * ...
   * E-Mail Export Funktion: Vorgefertigte E-Mail für manuellen E-Mail-Verkehr
 
-#### Bestellvorschläge generieren
+#### Bestellvorschläge generieren 🤖
 * _Anhand von aktuellen Lagerbeständen Vorschläge generieren_
   * Anhand von Mindestlagerbestand
   * Regelmäßige Bestellungen
@@ -57,11 +57,11 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
   * Regeln in einer Datenbank speichern
 * Bei wichtigen Produkten automatisierte Push-Benachrichtigungen per Mail oder App an Verantwortlichen senden
 
-#### Bestellungen an Lieferanten schicken
+#### Bestellungen an Lieferanten schicken 📦
 * _API-Schnittstellen von Lieferanten verwenden, falls verfügbar_
 * Automatisierte E-Mail verschicken, wenn z.B. keine API-Schnittstelle verfügbar ist
 
-#### Bestellungsmanagement
+#### Bestellungsmanagement 👣
 * Verschiedene Bestellzustände: Verschickt, Rückmeldung erhalten, Geliefert, Storniert, ...
 * _Rückmeldung von Lieferanten per API_ oder Mail ermöglichen
   * Bestellstatus automatisiert anpassen
@@ -71,7 +71,7 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
 * UI: Einfache Handhabung von abgeschickten Bestellungen
   * z.B. Stornierung über einen Button, alle Daten anzeigen lassen, ...
 
-#### Benutzer- und Rollensystem
+#### Benutzer- und Rollensystem 👥
 * Accounts mit Benutzername und Passwort
 * Rollen und Rechtesystem:
   * Admin: Entwickler für Support, administrative Zwecke
@@ -82,7 +82,7 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
   * (Mitarbeiter): Lesen-Rechte, kann Bestellvorschläge erstellen
   * ...
 
-#### Produktpflege
+#### Produktpflege 💅
 * Produkte über Stammdaten hinaus pflegen
   * _Stammdaten aus dem Lagerbestand_:
     * Produkt-Nr.
@@ -93,7 +93,7 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
   * Jegliche andere für Bestellungen relevante Informationen, die man von einem Produkt ableiten kann (uns ist nichts mehr eingefallen)
  * Produktübersicht über eine Datenbank
 
-#### Systemübergreifende Kompatibilität
+#### Systemübergreifende Kompatibilität 🗺
 * Web-Oberfläche über ein lokales Netzwerk für Darstellung auf allen Geräten
 
 ### 🆘 Drittanbieterkomponenten
