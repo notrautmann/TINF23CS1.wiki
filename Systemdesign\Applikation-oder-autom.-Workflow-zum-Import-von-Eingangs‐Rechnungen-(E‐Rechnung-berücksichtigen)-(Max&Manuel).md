@@ -33,3 +33,12 @@ Ursprüngliches Dokument (PDF / XML) als Download / Vorschau.
 Manuelle Korrektur möglich.
 
 Button: Fehler beheben & neu verarbeiten.
+
+### Eingaben / Datenquellen
+
+| Quelle                  | Format                       |
+|--------------------------|-------------------------------|
+| E-Mail-Postfach          | PDF, XRechnung (XML)         |
+| Datei-Upload             | PDF, XRechnung, ZUGFeRD      |
+| Externe API-Schnittstellen | JSON, XML                   |
+
