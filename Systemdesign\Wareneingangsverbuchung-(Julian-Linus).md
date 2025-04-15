@@ -1,6 +1,7 @@
 ## Requirements
 ### Daten im System
 * Zutaten mit EAN
+    * Annahme: Jedes Produkt hat eine EAN und damit automatisch eine Mengeneinheit
 * Bestellungen (erwartete Ware)
     * Einem Lieferanten zugewiesen
     * Zutaten inklusive Menge
