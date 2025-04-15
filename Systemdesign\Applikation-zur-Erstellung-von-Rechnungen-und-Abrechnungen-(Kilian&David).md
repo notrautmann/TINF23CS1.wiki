@@ -1,4 +1,3 @@
-
 # Lösungskonzept
 
 # Eingangsdaten (Input)
