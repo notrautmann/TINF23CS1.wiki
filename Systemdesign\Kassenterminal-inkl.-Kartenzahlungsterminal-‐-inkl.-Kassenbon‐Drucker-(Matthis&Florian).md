@@ -1,8 +1,23 @@
 ## Kassenterminal
 
 
-## Was wird angezeigt
-### Was muss vorhanden sein
+## Die Kasse
+### Was muss vorhanden sein (Hardware)
+- Gerät für die Kassierer um Preise einzugeben / Produkte auszuwählen und somit den Bezahlprozess zu starten
+- Gerät für die Bargeldlose Zahlung verbunden via USB mit dem Kassenterminal
+- Kasse mit Bargeld zum aufnehmen und wechseln von Bargeld
+- Anzeige für den Kunden zur Darstellung des Preises (Bei Kartenzahlung, diese Info auch auf dem Kartenlesegerät)
+- Kassenbondrucker integriert in der Kasse oder extern verbunden
+
+### Funktionen
+Funktion | Beschreibung
+Revisionssicherheit | Kassenbons müssen gespeichert werden (GoBD konform)
+Tagesabschluss-Funktion | Mitarbeiter macht Schichtende inkl. Zählung
+Produktfilter / Schnellsuche | Für Bedienung mit vielen Produkten
+Möglichkeit Preise direkt einzugeben | Für Sonderaktionen o.ä.
+Vorbestellungen | Kunden können vor Ort abholen
+Mehrwertsteuer korrekt anzeigen | Unterschiedlich je nach Produkt (z. B. 7 %/19 %)
+Allergenanzeige / Inhaltsstoffe abrufbar | Per QR-Code auf Bon
 
 
 ## Informationen die vom System benötigt werden
