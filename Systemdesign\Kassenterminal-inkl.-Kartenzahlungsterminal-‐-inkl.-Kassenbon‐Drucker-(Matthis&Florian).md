@@ -5,10 +5,11 @@
 ### Was muss vorhanden sein (Hardware)
 - Gerät für die Kassierer um Preise einzugeben / Produkte auszuwählen und somit den Bezahlprozess zu starten
 -> [Orderman Kassensystem mit allen optionalen Sachen bitti](https://orderman.com/wp-content/uploads/Orderman-Magellan-Product-Sheet-v2-DEUTSCH-1.pdf)
-- Gerät für die Bargeldlose Zahlung verbunden via USB mit dem Kassenterminal
+- (Gerät für die Bargeldlose Zahlung verbunden via USB mit dem Kassenterminal) -> im Kassensystem enthalten
 - Kasse mit Bargeld zum aufnehmen und wechseln von Bargeld
-- Anzeige für den Kunden zur Darstellung des Preises (Bei Kartenzahlung, diese Info auch auf dem Kartenlesegerät)
+- (Anzeige für den Kunden zur Darstellung des Preises (Bei Kartenzahlung, diese Info auch auf dem Kartenlesegerät)) -> im Kassensystem enthalten 
 - Kassenbondrucker integriert in der Kasse oder extern verbunden
+-> [Bondrucker](https://orderman.com/wp-content/uploads/Orderman_Pulse_ST20ST30-DE-1.pdf)
 
 ### Funktionen
 | Funktion | Beschreibung
