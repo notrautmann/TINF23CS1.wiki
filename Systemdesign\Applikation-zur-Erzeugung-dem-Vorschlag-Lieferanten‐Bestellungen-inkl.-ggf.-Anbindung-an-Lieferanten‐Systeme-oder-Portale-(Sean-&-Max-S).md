@@ -2,23 +2,23 @@
 # 📄 Bestellportal 
 ## 🔝 High-Level
 ### 💡 Anforderungen an die Umsetzung
-* [Bestellungen erzeugen/generieren](#bestellungen-erzeugengenerieren)
+* [Bestellungen erzeugen/generieren](#bestellungen-erzeugengenerieren-)
   * Regeln zur Bestellungsgeneration selber erstellen
   * Bestellungen in verschiedene Formate exportieren (PDF, E-Mail, PNG, ...)
-* [Anhand vom Lagerbestand Bestellvorschläge generieren](#bestellvorschläge-generieren)
+* [Anhand vom Lagerbestand Bestellvorschläge generieren](#bestellvorschläge-generieren-)
   * Einbindung von Lagerbestandsdaten, Kassensystem, etc.
   * ggf. Benachrichtigungen (Push-Benachrichtigungen bei wichtigen Produkten, ...)
-* [Bestellungen an Lieferanten schicken](#bestellungen-an-lieferanten-schicken) (falls automatisiert möglich)
-* [Bestellungsmanagement](#bestellungsmanagement)
+* [Bestellungen an Lieferanten schicken](#bestellungen-an-lieferanten-schicken-) (falls automatisiert möglich)
+* [Bestellungsmanagement](#bestellungsmanagement-)
   * Bestellzustände: Versendet, Abgeschlossen, ...
   * Rückmeldung von Lieferanten ermöglichen (optional)
   * Management der Bestellungen (Stornierung, Aktualisierung, ...)
-* [Benutzer- und Rollensystem](#benutzer--und-rollensystem) (Admin, Lieferant, Besteller, ...)
-* [Produktpflege](#produktpflege)
+* [Benutzer- und Rollensystem](#benutzer--und-rollensystem-) (Admin, Lieferant, Besteller, ...)
+* [Produktpflege](#produktpflege-)
   * Welche Produkte gibt es und welche können bestellt werden?
   * Über welchen Lieferanten / Rahmenvertrag kann man bestellen?
   * Welche Produkte haben keinen aktiven Lieferanten?
-* [Systemübergreifende Kompatibilität](#systemübergreifende-kompatibilität) (App soll auf Windows, Mac, Mobile laufen) (optional)
+* [Systemübergreifende Kompatibilität](#systemübergreifende-kompatibilität-) (App soll auf Windows, Mac, Mobile laufen) (optional)
 
 ## 🤡 Entwicklungsaufwand
 Aus [Anforderungsanalsyse](https://github.com/notrautmann/TINF23CS1/wiki/Anforderungsanalyse):
