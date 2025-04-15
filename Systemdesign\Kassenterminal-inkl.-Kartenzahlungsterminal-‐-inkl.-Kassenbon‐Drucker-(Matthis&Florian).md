@@ -10,14 +10,15 @@
 - Kassenbondrucker integriert in der Kasse oder extern verbunden
 
 ### Funktionen
-Funktion | Beschreibung
-Revisionssicherheit | Kassenbons müssen gespeichert werden (GoBD konform)
-Tagesabschluss-Funktion | Mitarbeiter macht Schichtende inkl. Zählung
-Produktfilter / Schnellsuche | Für Bedienung mit vielen Produkten
-Möglichkeit Preise direkt einzugeben | Für Sonderaktionen o.ä.
-Vorbestellungen | Kunden können vor Ort abholen
-Mehrwertsteuer korrekt anzeigen | Unterschiedlich je nach Produkt (z. B. 7 %/19 %)
-Allergenanzeige / Inhaltsstoffe abrufbar | Per QR-Code auf Bon
+| Funktion | Beschreibung
+|-|-
+| Revisionssicherheit | Kassenbons müssen gespeichert werden (GoBD konform)
+| Tagesabschluss-Funktion | Mitarbeiter macht Schichtende inkl. Zählung
+| Produktfilter / Schnellsuche | Für Bedienung mit vielen Produkten
+| Möglichkeit Preise direkt einzugeben | Für Sonderaktionen o.ä.
+| Vorbestellungen | Kunden können vor Ort abholen
+| Mehrwertsteuer korrekt anzeigen | Unterschiedlich je nach Produkt (z. B. 7 %/19 %)
+| Allergenanzeige / Inhaltsstoffe abrufbar | Per QR-Code auf Bon
 
 
 ## Informationen die vom System benötigt werden
