@@ -9,9 +9,10 @@
   * Einbindung von Lagerbestandsdaten, Kassensystem, etc.
   * ggf. Benachrichtigungen (Push-Benachrichtigungen bei wichtigen Produkten, ...)
 * [Bestellungen an Lieferanten schicken](#bestellungen-an-lieferanten-schicken) (falls automatisiert möglich)
+* [Bestellungsmanagement](#bestellungsmanagement)
+  * Bestellzustände: Versendet, Abgeschlossen, ...
   * Rückmeldung von Lieferanten ermöglichen (optional)
   * Management der Bestellungen (Stornierung, Aktualisierung, ...)
-* [Bestellstatus](#bestellstatus) (Versendet, Abgeschlossen, ...)
 * [Benutzer- und Rollensystem](#benutzer--und-rollensystem) (Admin, Lieferant, Besteller, ...)
 * [Produktpflege](#produktpflege)
   * Welche Produkte gibt es und welche können bestellt werden?
@@ -35,27 +36,59 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
 * Formular zur Bestellung von Produkten mit folgenden Daten:
   * Zu bestellendes Produkt (ggf. über Produktnummer aus dem Lagerbestand)
   * Menge des zu bestellenden Produkts (je nach Produkttyp in Liter, Packungen, Stück, ...)
+    * Stückzahl-Multiplikatoren (z. B. „immer in 6er-Einheiten“)
   * Lieferanten auswählen (aus verfügbaren für dieses Produkt)
     * ggf. Rahmenvertrag auswählen
   * Bestelldatum (Bestellung in x Tagen abschicken)
+  * Erstellt von: Mitarbeiter XY, Generierter Vorschlag, ...
 * Vorlagen für wiederkehrende Bestellungen
 * _Export-Funktionen_: PDF, CSV, JSON, Excel, ...
   * PDF: Zum Ausdrucken
   * CSV, JSON: für nicht eingebundene Lieferanten API
   * ...
-  * E-Mail Export Funktion: Vorgefertigte E-Mail für E-Mail-Verkehr mit nicht eingebundenem Lieferanten
+  * E-Mail Export Funktion: Vorgefertigte E-Mail für manuellen E-Mail-Verkehr
 
 #### Bestellvorschläge generieren
+* _Anhand von aktuellen Lagerbeständen Vorschläge generieren_
+  * Anhand von Mindestlagerbestand
+  * Regelmäßige Bestellungen
+* Als Nutzer der Applikation Regeln zur Vorschlagsgenerierung erstellen
+  * Beispiel UI: „Wenn X unterschritten, dann Y bestellen“ (Regel-Baukasten)
+  * Regeln in einer Datenbank speichern
+* Bei wichtigen Produkten automatisierte Push-Benachrichtigungen per Mail oder App an Verantwortlichen senden
 
 #### Bestellungen an Lieferanten schicken
+* _API-Schnittstellen von Lieferanten verwenden, falls verfügbar_
+* Automatisierte E-Mail verschicken, wenn z.B. keine API-Schnittstelle verfügbar ist
 
-#### Bestellstatus
+#### Bestellungsmanagement
+* Verschiedene Bestellzustände: Verschickt, Rückmeldung erhalten, Geliefert, Storniert, ...
+* _Rückmeldung von Lieferanten per API_ oder Mail ermöglichen
+  * Bestellstatus automatisiert anpassen
+* Übersicht über Bestellungen über eine Datenbank
+  * Filter für aktive/laufende Bestellungen, abgeschlossene Bestellungen, etc.
+* UI: Einfache Handhabung von abgeschickten Bestellungen
+  * z.B. Stornierung über einen Button, alle Daten anzeigen lassen, ...
 
 #### Benutzer- und Rollensystem
+* Accounts mit Benutzername und Passwort
+* Rollen und Rechtesystem:
+  * Admin: Entwickler für Support, administrative Zwecke
+  * Lieferant: Stammdaten selber verwalten
+    * Adresse, Telefonnummer, etc.
+  * Besteller: Kann Bestellungen tätigen, verwalten, etc.
+  * (Lagerpersonal): Verwaltung von Lagerbeständen (falls manuell) oder Hinzufügen neuer Produkte
+  * (Mitarbeiter): Lesen-Rechte, kann Bestellvorschläge erstellen
+  * ...
 
 #### Produktpflege
 
 #### Systemübergreifende Kompatibilität
 
 ### 🆘 Drittanbieterkomponenten
+**Interne Schnittstellen**:
+* Anhand von aktuellen Lagerbeständen Vorschläge generieren: Interne Schnittstelle zum Bestandsmanagement
+* API-Schnittstellen von Lieferanten
+
+**Externe Schnittstellen**:
 * Exportfunktionen für PDF, CSV, JSON, Excel durch Drittanbieter App
