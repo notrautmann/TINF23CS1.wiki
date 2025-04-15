@@ -1,1 +1,28 @@
+## Workflow
+```mermaid
+flowchart TD;
+    start[Warenanlieferung];
+    check{Barcode vorhanden und lesbar?}
+    scan[Scan];
+    manual[Manuelle Eingabe];
+    scanInterface[Schnittstelle Applikation];
+    checkAPI{EAN erwartet?};
+    accept[Ware akzeptieren];
+    deny[Ware ablehnen];
+    checkManual{Ware einbuchen?};
+    start-->check;
+    check-->|Ja| scan;
+    check-->|Nein| manual;
+    scan-->|Übertragung EAN| scanInterface;
+    scanInterface-->checkAPI;
+    checkAPI-->|Ja| accept;
+    checkAPI-->|Nein| manual;
+    manual-->checkManual;
+    checkManual-->|Ja| accept;
+    checkManual-->|Nein| deny;
+```
+
 ## Requirements
+
+## Extern
+* Bluetooth Barcode Scanner 150€ https://www.barcodescanner.de/Barcodescanner-Casper-BCS200/101528
