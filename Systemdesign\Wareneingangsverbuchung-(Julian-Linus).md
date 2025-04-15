@@ -10,6 +10,8 @@ flowchart TD;
     accept[Ware einbuchen];
     deny[Ware ablehnen];
     checkManual{Ware einbuchen?};
+    stock[Bestand aktualisieren];
+    order[Ausstehende Menge reduzieren];
     start-->check;
     check-->|Ja| scan;
     check-->|Nein| manual;
@@ -20,6 +22,8 @@ flowchart TD;
     manual-->checkManual;
     checkManual-->|Ja| accept;
     checkManual-->|Nein| deny;
+    accept-->stock;
+    accept-->order;
 ```
 
 ## Requirements
