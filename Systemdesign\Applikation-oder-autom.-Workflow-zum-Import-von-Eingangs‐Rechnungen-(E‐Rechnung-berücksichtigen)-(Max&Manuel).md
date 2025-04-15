@@ -1,6 +1,6 @@
 # Systemkomponenten – Übersicht
 
-wird in das Rechnungsprogramm von Gruppe 10 eingebunden (UI wird nicht von uns gehandhabt)
+wird in das [Rechnungsprogramm von Gruppe 10](https://github.com/notrautmann/TINF23CS1/wiki/Systemdesign%5CApplikation-zur-Erstellung-von-Rechnungen-und-Abrechnungen-(Kilian&David)) eingebunden (UI wird nicht von uns gehandhabt)
 
 Verwende PHP (zugferd library gibt es nur für PHP)
 
