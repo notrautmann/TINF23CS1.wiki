@@ -13,7 +13,27 @@
   * Überblick über Auftragsstatus (inkl. Prioritäten, Deadlines, ggf. Vorbestellungen)
 * **Systemadministrator*in**:
   * Nur eingeschränkter Bedarf an dieser Oberfläche, allerdings Möglichkeit zu prüfen, ob Daten korrekt fließen (z. B. korrekte Schnittstellen zu Lager-/Kassensystem)
+
 ## 1.2 Funktionsumfang
+1. **Übersichtsliste der Produktionsaufträge**
+   * Filter nach Datum, Produkt, Auftragstatus (geplant, in Bearbeitung, fertig, etc.)
+   * Anzeige der relevanten Metadaten (Produktname, Menge, Deadline, zugewiesene Mitarbeiter*in oder Schicht, Maschinenbedarf)
+   * Möglichkeit, schnell zwischen Tages-, Wochen- und Monatsansicht zu wechseln
+2. **Detailansicht eines Auftrags**
+   * Enthält Rezeptdetails (Zutaten, Schritt-für-Schritt-Anleitung, Backzeiten, Temperaturen)
+   * Zeigt, ob alle Zutaten vorrätig sind und wann Maschinenressourcen verfügbar sind
+   * Fortschrittsanzeige („Zubereitung läuft“, „Gärung“, „Backen“, „Abkühlen“, etc.)
+   * Interaktionsmöglichkeit, um Statusupdates einzutragen oder verantwortliche Person/Maschine zu ändern
+3. **Ressourcenübersicht**
+   * Kurzer Einblick, ob bestimmte Maschinen (z. B. Ofen, Teigknetmaschine) zu bestimmten Zeiten blockiert sind
+   * Ggf. Verknüpfung zur Lagerverwaltung: Warnung bei knappem Bestand („Zutatenbestand unter Mindestlevel“)
+4. **Benachrichtigung und Eskalation**
+   * Automatische Benachrichtigung an Bäcker*innen bzw. Produktionsleitung, wenn sich Verzögerungen ergeben oder Zutaten fehlen
+   * Erinnerungsfunktion (z. B. „Teig ist fertig zum Formen“ nach einer gewissen Gärzeit)
+5. **Berichte und Auswertungen**
+   * Historische Daten („Welche Mengen wurden an Tag X tatsächlich produziert?“)
+   * Statistik zur Abweichung zwischen geplanter und tatsächlicher Produktionszeit
+   * Grundlage für Verbesserung der Produktionsabläufe und Minimierung von Engpässen
 
 ## 1.3 Technische Aspekte
 
