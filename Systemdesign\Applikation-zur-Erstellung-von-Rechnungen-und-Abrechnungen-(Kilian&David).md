@@ -19,17 +19,15 @@
 - Preis 
 - Ausstellungsdatum 
 
-
 ## Ausgabedaten (Output)
-- Fertige Rechnung
-- Finanzdaten export 
 - Rechnungsdokumente 
-- Steuerrelevante exporte 
-- Zusammenfassung für den Bäcker besitzer 
+- Steuerrelevante Exportdaten
+- Reports für den Bäckereibesitzer 
 
 ## Benötigte Informationen im System
-- Kundendaten (für geschäftskunden) 
-- Produktdaten (Preis, Produktliste ...)
+- Kundendaten (für Geschäftskunden) 
+- Produktdaten (Preis, Produktliste, ...)
+- Steuerliche Daten (MwSt., ...)
 
 # Berechtigungskonzept
 
