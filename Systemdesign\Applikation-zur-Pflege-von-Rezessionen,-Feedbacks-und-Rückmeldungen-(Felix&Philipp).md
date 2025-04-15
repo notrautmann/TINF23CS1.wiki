@@ -12,9 +12,8 @@
 ## Ansichten
 ### Input
 - Nur eine Ansicht, die Selbe für Kunden und Mitarbeiter
-- Irgendwie auf eigene Bestelliung beziehen (Code auf dem Bon?)
-- Generelles Feedback mit Smileys
-- Detailiertes Feedback über einzelne Items als Drop-Down mit vorgefertigten Auswahlmöglichkeiten
+- Irgendwie auf eigene Bestellung beziehen (Code auf dem Bon?)
+- Generelles Feedback mit Smileys zu vorgefertigten Kategorien mit optionalem Kommentartext
 ### Einsicht
 - Filter View
   - Datum
@@ -25,10 +24,11 @@
 - Bestellungs-Informationen abrufen
 - Feedback-Informationen persistent speichern -> Datenbank
 - Feedback-Informationen für andere Prozesse abrufbar machen -> API
-- Graphische Benutzeroberflächen
+- Graphische Benutzeroberflächen (Kundenpanel im Verkaufsraum und/oder Website, Adminpanel im ERP/Website/...)
 
 ### Kaufenden-/Verkaufendenansicht(*innen)
 ![image](https://github.com/user-attachments/assets/cab16d71-7fd0-40de-a1ad-33bf9035856a)
 ### Adminpanel
 ![image](https://github.com/user-attachments/assets/46467a0a-5434-4ba7-b014-ae7199f1a336)
-
+- Dashboard für graphische Aufbereitung von Feedbacks mit Priorität
+- Feedbacks sollen einzeln einsehbar sein
