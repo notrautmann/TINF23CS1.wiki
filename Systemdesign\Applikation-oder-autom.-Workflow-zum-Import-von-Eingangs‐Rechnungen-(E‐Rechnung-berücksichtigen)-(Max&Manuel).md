@@ -24,7 +24,7 @@ Startseite: Rechnungsübersicht
 | Status                    | Erfolgreich / Fehler / In Bearbeitung |
 | Fehlerdetails (bei Fehler)| Link zu Fehlerbeschreibung            |
 
-Detailansicht einer Rechnung
+## Detailansicht einer Rechnung:
 
 Eingelesene Felder: Rechnungsnummer, Lieferant, Betrag, Zahlungsziel, IBAN.
 
