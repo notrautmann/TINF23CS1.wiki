@@ -22,3 +22,6 @@
 - Detail View
   - Alle Details der Bestellung
 ## Schnittstellen
+- Bestellungs-Informationen abrufen
+- Feedback-Informationen persistent speichern -> Datenbank
+- Graphische Benutzeroberflächen
