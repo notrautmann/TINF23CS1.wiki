@@ -54,3 +54,5 @@
 ## Detailansicht eines Auftrags
 ![image](https://github.com/user-attachments/assets/4affdc1a-f396-46de-94a4-a6d380bc83f1)
 
+## Ressourcenübersicht (Beispiel)
+![image](https://github.com/user-attachments/assets/e760ed35-e9f6-46f6-8e09-fd28f1299891)
