@@ -43,6 +43,7 @@
 
 # UI/UX Mockup
 ![UI-UX-Mockup](https://github.com/user-attachments/assets/155b125f-c70b-42c1-9322-e972e5a6d953)
+<img width="1043" alt="image" src="https://github.com/user-attachments/assets/fb8b4b95-a37e-416b-bb90-c0f081251534" />
 
 # Technische Umsetzung
 
