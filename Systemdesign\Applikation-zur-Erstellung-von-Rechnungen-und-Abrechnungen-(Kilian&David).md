@@ -28,6 +28,16 @@
 
 # Berechtigungskonzept
 
+* Bäckereibesitzer: Vollzugriff auf alle Funktionen und Daten
+
+* Kassierer: Erstellung von Kundenabrechnungen, 
+
+* Steuerberater: Lesezugriff auf Rechnungsdaten oder Rechte zum exportieren der Rechnungen
+
+* Systemadministrator: Zugriff für mögliche Systemwartungen
+
+* Entwickler: Zugriff für Wartungsarbeiten und Erweiterungsarbeiten an dem Modul
+
 # UI/UX Mockup
 
 # Technische Umsetzung
