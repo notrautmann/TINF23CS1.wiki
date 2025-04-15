@@ -1,5 +1,7 @@
 # Systemkomponenten – Übersicht
 
+wird in das Rechnungsprogramm von Gruppe 10 eingebunden (UI wird nicht von uns gehandhabt)
+
 Verwende PHP (zugferd library gibt es nur für PHP)
 
 ## Datenbank
