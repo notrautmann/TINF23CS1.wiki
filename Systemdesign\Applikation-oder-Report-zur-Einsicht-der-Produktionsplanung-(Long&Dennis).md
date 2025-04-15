@@ -41,3 +41,7 @@
 
 ## Produktionsplan
 ![image](https://github.com/user-attachments/assets/8073cf55-1df2-4ef6-bef4-cb28cd0790f0)
+
+## Detailansicht eines Auftrags
+![image](https://github.com/user-attachments/assets/4affdc1a-f396-46de-94a4-a6d380bc83f1)
+
