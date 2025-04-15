@@ -30,7 +30,7 @@
 # Design
 Farbschema: Helles Hintergrund-Layout mit klaren Kontrastfarben (z. B. Blau für Buttons, Grau für Tabellen) \
 Buttons: Abgerundet, modern (Material Design-Stil) \
-Icons: unterstützend (z. B. 🧑‍🍳 für Bäcker, 📦 für Produkte) \
+Icons: unterstützend (z. B. 🧑‍🍳 für Bäcker, 📦 für Produkte) 
 
 # Dokumentation & Historie
 
