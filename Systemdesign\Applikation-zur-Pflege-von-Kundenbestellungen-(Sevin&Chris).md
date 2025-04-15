@@ -14,11 +14,11 @@ Webanwendung
 ### Anwendung muss
 
 * unterscheiden können zwischen B2B und Privatkunde
-* Produkte mit Anzahl auswählen können
 * Datum kennen wann Bestellung fertig sein soll
 * Namen des Bestellers kennen
 * Bei B2B wiederkehrende Bestellungen (jeden Arbeitstag/jeden Dienstag/ etc.)
 * Wo soll abgeholt werden? (Filiale)
+* Produkte mit Anzahl auswählen können
 
 ### Mock-UI
 
