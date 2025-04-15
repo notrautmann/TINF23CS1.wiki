@@ -24,4 +24,5 @@
 ## Schnittstellen
 - Bestellungs-Informationen abrufen
 - Feedback-Informationen persistent speichern -> Datenbank
+- Feedback-Informationen für andere Prozesse abrufbar machen -> API
 - Graphische Benutzeroberflächen
