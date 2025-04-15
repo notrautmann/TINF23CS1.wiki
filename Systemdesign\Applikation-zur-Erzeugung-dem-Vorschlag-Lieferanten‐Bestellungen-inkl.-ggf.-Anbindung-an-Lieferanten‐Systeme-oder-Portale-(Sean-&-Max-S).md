@@ -47,6 +47,9 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
   * CSV, JSON: für nicht eingebundene Lieferanten API
   * ...
   * E-Mail Export Funktion: Vorgefertigte E-Mail für manuellen E-Mail-Verkehr
+* UI-Mockup (mithilfe von ChatGPT)
+<img src="https://github.com/user-attachments/assets/35a73ea2-25d5-4933-9435-fd79225ac3cc" width="720">
+
 
 #### Bestellvorschläge generieren 🤖
 * _Anhand von aktuellen Lagerbeständen Vorschläge generieren_
