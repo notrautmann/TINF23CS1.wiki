@@ -23,3 +23,13 @@ Startseite: Rechnungsübersicht
 | Betrag                    | Automatisch ausgelesen                |
 | Status                    | Erfolgreich / Fehler / In Bearbeitung |
 | Fehlerdetails (bei Fehler)| Link zu Fehlerbeschreibung            |
+
+Detailansicht einer Rechnung
+
+Eingelesene Felder: Rechnungsnummer, Lieferant, Betrag, Zahlungsziel, IBAN.
+
+Ursprüngliches Dokument (PDF / XML) als Download / Vorschau.
+
+Manuelle Korrektur möglich.
+
+Button: Fehler beheben & neu verarbeiten.
