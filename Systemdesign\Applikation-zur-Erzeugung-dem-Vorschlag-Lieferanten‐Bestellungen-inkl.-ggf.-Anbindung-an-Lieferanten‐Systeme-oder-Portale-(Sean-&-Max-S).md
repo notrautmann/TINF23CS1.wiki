@@ -82,13 +82,26 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
   * ...
 
 #### Produktpflege
+* Produkte über Stammdaten hinaus pflegen
+  * _Stammdaten aus dem Lagerbestand_:
+    * Produkt-Nr.
+    * Lagerbestandsmenge
+    * Produktbeschreibung (evtl. Bilder)
+    * ...
+  * Verfügbare Lieferanten und Rahmenverträge
+  * Jegliche andere für Bestellungen relevante Informationen, die man von einem Produkt ableiten kann (uns ist nichts mehr eingefallen)
+ * Produktübersicht über eine Datenbank
 
 #### Systemübergreifende Kompatibilität
+* Web-Oberfläche über ein lokales Netzwerk für Darstellung auf allen Geräten
 
 ### 🆘 Drittanbieterkomponenten
 **Interne Schnittstellen**:
-* Anhand von aktuellen Lagerbeständen Vorschläge generieren: Interne Schnittstelle zum Bestandsmanagement
-* API-Schnittstellen von Lieferanten
+* Interner Lagerbestand
+  * Anhand von aktuellen Lagerbeständen Vorschläge generieren: Interne Schnittstelle zum Bestandsmanagement
+  * Daten aus dem Lagerbestand übernehmen
+* API-Schnittstellen für Lieferanten (*Wir** stellen bereit)
 
 **Externe Schnittstellen**:
 * Exportfunktionen für PDF, CSV, JSON, Excel durch Drittanbieter App
+* API-Schnittstellen von Lieferanten (**Sie** stellen bereit)
