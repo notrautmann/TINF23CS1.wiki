@@ -27,7 +27,7 @@
 flowchart TD;
     start[Warenanlieferung];
     vendor[Auswahl Bestellung im UI];
-    check{Barcode mit EAN vorhanden und lesbar?}
+    check{Barcode mit EAN auf Ware vorhanden und lesbar?}
     scan[Scan];
     manual[Manuelle Eingabe UI];
     scanInterface[Schnittstelle Applikation];
