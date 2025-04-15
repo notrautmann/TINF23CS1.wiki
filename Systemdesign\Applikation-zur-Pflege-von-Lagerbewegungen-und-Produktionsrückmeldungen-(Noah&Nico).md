@@ -1,11 +1,11 @@
-Ziel
+## Ziel
 
 Die Applikation soll Lagerbewegungen (Warenein- und -ausgänge, Umlagerungen, Inventuren) sowie Produktionsrückmeldungen (z.B. produzierte Mengen, Ausschuss, Verbrauch von Rohstoffen) effizient und benutzerfreundlich erfassen, verwalten und auswerten.
 
 
-Ein- und Ausgabedaten
+## Ein- und Ausgabedaten
 
-Input:
+### Input:
 
 * Manuelle Eingabe durch Mitarbeitende (z.B. über PC, Tablet, Scanner)
 
@@ -13,7 +13,7 @@ Input:
 
 * Import von Produktionsdaten aus der Produktionsplanung (z.B. Produktionsmengen)
 
-Output:
+### Output:
 
 * Aktuelle Lagerbestände (Rohstoffe, Halbfertig- und Fertigprodukte)
 
@@ -24,9 +24,9 @@ Output:
 * Exportfunktionen (z.B. für Buchhaltung, Controlling, Einkauf)
 
 
-Zentrale Funktionen
+## Zentrale Funktionen
 
-Lagerverwaltung:
+### Lagerverwaltung:
 
 * Wareneingangs/-ausgangsdaten verwalten
 
@@ -36,10 +36,14 @@ Lagerverwaltung:
 
 * Automatische Bestandsaktualisierung bei Produktion und Verkauf
 
-Produktionsrückmeldung:
+### Produktionsrückmeldung:
 
 * Automatischer Import produzierter Mengen
 
 * Rückmeldung von Ausschuss und Ursachen
 
 * Anpassung der Lagerbestände in Echtzeit
+
+## Mochup
+
+![Top 3](https://github.com/user-attachments/assets/047d5983-42df-409b-93b5-d3097a0c8cfc)
