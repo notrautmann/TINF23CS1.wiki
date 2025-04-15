@@ -47,9 +47,8 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
   * CSV, JSON: für nicht eingebundene Lieferanten API
   * ...
   * E-Mail Export Funktion: Vorgefertigte E-Mail für manuellen E-Mail-Verkehr
-* UI-Mockup (mithilfe von ChatGPT)
+* UI-Mockup (mithilfe von ChatGPT):
 <img src="https://github.com/user-attachments/assets/35a73ea2-25d5-4933-9435-fd79225ac3cc" width="600">
-
 
 #### Bestellvorschläge generieren 🤖
 * _Anhand von aktuellen Lagerbeständen Vorschläge generieren_
@@ -59,6 +58,8 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
   * Beispiel UI: „Wenn X unterschritten, dann Y bestellen“ (Regel-Baukasten)
   * Regeln in einer Datenbank speichern
 * Bei wichtigen Produkten automatisierte Push-Benachrichtigungen per Mail oder App an Verantwortlichen senden
+* UI-Mockup (mithilfe von ChatGPT):
+<img src="https://github.com/user-attachments/assets/92340226-6a6c-4c2c-82b3-87048ac5582e" width="500">
 
 #### Bestellungen an Lieferanten schicken 📦
 * _API-Schnittstellen von Lieferanten verwenden, falls verfügbar_
@@ -95,10 +96,13 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
   * Verfügbare Lieferanten und Rahmenverträge
   * Jegliche andere für Bestellungen relevante Informationen, die man von einem Produkt ableiten kann (uns ist nichts mehr eingefallen)
  * Produktübersicht über eine Datenbank
+* UI Mockup (mithilfe von ChatGPT):
+<img src="https://github.com/user-attachments/assets/36914608-c5ff-4066-927d-d0fdab5d21e5" width="500">
 
 #### Systemübergreifende Kompatibilität 🗺
 * Web-Oberfläche über ein lokales Netzwerk für Darstellung auf allen Geräten
 
+---
 ### 🆘 Drittanbieterkomponenten
 **Interne Schnittstellen**:
 * [Interner Lagerbestand](https://github.com/notrautmann/TINF23CS1/wiki/Systemdesign%5CApplikation-zur-Pflege-von-Lagerbewegungen-und-Produktionsr%C3%BCckmeldungen-(Noah&Nico))
