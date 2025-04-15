@@ -43,6 +43,11 @@
 
 # UI/UX Mockup
 ![UI-UX-Mockup](https://github.com/user-attachments/assets/155b125f-c70b-42c1-9322-e972e5a6d953)
+Rechnungsübersicht
+<img width="1043" alt="image" src="https://github.com/user-attachments/assets/bcaf811c-c8ee-46d6-b7e4-23d8d98e2b17" />
+Neue Rechnung erstellen
+<img width="1019" alt="image" src="https://github.com/user-attachments/assets/e3165a57-6789-47a3-a90e-872199bbd9e3" />
+Tagesabschluss Ansicht
 <img width="1043" alt="image" src="https://github.com/user-attachments/assets/fb8b4b95-a37e-416b-bb90-c0f081251534" />
 
 # Technische Umsetzung
