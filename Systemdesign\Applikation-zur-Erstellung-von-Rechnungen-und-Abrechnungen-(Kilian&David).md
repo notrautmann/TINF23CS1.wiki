@@ -52,6 +52,15 @@ Tagesabschluss Ansicht
 
 # Technische Umsetzung
 
+**Architektur:** Web-Client mit REST-API und SQL-Datenbank.  
+**Stack:** React/Vue, Node.js/Django, PostgreSQL/MySQL, JWT.  
+**Funktionen:** PDF-Erstellung, CSV/DATEV-Export, Rollenverwaltung.  
+**Sicherheit:** HTTPS, XSS/CSRF/SQLi-Schutz, Logging.  
+**Wartung:** Modular, API-first, Swagger-Doku, Monitoring.  
+**Backups:** Täglich + manueller Export.  
+**Schnittstellen:** Kassensysteme, DATEV, Webhooks.
+
+
 # Verknüpfungen mit anderen Modulen
 
 | Systemkomponente  | Integrationen |
