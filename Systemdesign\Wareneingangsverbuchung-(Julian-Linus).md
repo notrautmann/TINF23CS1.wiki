@@ -10,9 +10,10 @@
 ```mermaid
 flowchart TD;
     start[Warenanlieferung];
+    vendor[Auswahl Lieferant im UI];
     check{Barcode vorhanden und lesbar?}
     scan[Scan];
-    manual[Manuelle Eingabe Userinterface];
+    manual[Manuelle Eingabe UI];
     scanInterface[Schnittstelle Applikation];
     checkAPI{EAN erwartet?};
     accept[Ware einbuchen];
@@ -20,7 +21,8 @@ flowchart TD;
     checkManual{Ware einbuchen?};
     stock[Bestand aktualisieren];
     order[Ausstehende Menge reduzieren];
-    start-->check;
+    start-->vendor;
+    vendor-->check;
     check-->|Ja| scan;
     check-->|Nein| manual;
     scan-->|Übertragung EAN| scanInterface;
