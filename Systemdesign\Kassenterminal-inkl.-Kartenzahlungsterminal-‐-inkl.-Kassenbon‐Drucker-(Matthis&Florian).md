@@ -36,7 +36,7 @@
 |-|-
 |Zahlungsvorgänge | Typ, Betrag, Zahlungsanbieter-Referenz (bei Karte)
 |Kundenfeedback / Reklamation | Kommentar, Grund, bezogenes Produkt
-|Kassenabschluss / Tagesabschluss | Summe Bar / Karte, Differenz, Stornos
+|Kassenabschluss / Tagesabschluss | Summe Bar / Karte, Differenz
 |Mitarbeiter-Erfassung | Login / Logout-Zeitpunkt, Kassen-ID
 
 ![SE_Kassenterminal drawio](https://github.com/user-attachments/assets/4a36135e-cae1-4291-af8f-d6ad7b0ee4ae)
