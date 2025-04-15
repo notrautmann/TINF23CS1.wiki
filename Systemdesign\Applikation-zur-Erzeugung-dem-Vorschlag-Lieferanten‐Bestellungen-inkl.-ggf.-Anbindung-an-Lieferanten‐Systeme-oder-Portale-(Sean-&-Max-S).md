@@ -5,12 +5,12 @@
 * [Bestellungen erzeugen/generieren](#bestellungen-erzeugengenerieren)
   * Regeln zur Bestellungsgeneration selber erstellen
   * Bestellungen in verschiedene Formate exportieren (PDF, E-Mail, PNG, ...)
-* [Bestellungen an Lieferanten schicken](#bestellungen-an-lieferanten-schicken) (falls automatisiert möglich)
-  * Rückmeldung von Lieferanten ermöglichen (optional)
-  * Management der Bestellungen (Stornierung, Aktualisierung, ...)
 * [Anhand vom Lagerbestand Bestellvorschläge generieren](#bestellvorschläge-generieren)
   * Einbindung von Lagerbestandsdaten, Kassensystem, etc.
   * ggf. Benachrichtigungen (Push-Benachrichtigungen bei wichtigen Produkten, ...)
+* [Bestellungen an Lieferanten schicken](#bestellungen-an-lieferanten-schicken) (falls automatisiert möglich)
+  * Rückmeldung von Lieferanten ermöglichen (optional)
+  * Management der Bestellungen (Stornierung, Aktualisierung, ...)
 * [Bestellstatus](#bestellstatus) (Versendet, Abgeschlossen, ...)
 * [Benutzer- und Rollensystem](#benutzer--und-rollensystem) (Admin, Lieferant, Besteller, ...)
 * [Produktpflege](#produktpflege)
@@ -19,7 +19,7 @@
   * Welche Produkte haben keinen aktiven Lieferanten?
 * [Systemübergreifende Kompatibilität](#systemübergreifende-kompatibilität) (App soll auf Windows, Mac, Mobile laufen) (optional)
 
-## Entwicklungsaufwand
+## 🤡 Entwicklungsaufwand
 Aus [Anforderungsanalsyse](https://github.com/notrautmann/TINF23CS1/wiki/Anforderungsanalyse):
 * Einzelne Filiale, hohe Lieferanteneinbindung, kein extrem hohes Budget für IT-Lösungen --> eigene minimalistische Lösung programmieren
 
@@ -29,7 +29,7 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
 
 ---
 ## 🚸 Low-Level
-### 🖥 Technische Umsetzung der Anforderungen
+### 🖥 Technische Funktionen der Anforderungen
 > _Kursiver Text_ zeigt, dass die Umsetzung Schnittstellen von außen benötigt (z.B. API der Lieferanten).
 #### Bestellungen erzeugen/generieren
 * Formular zur Bestellung von Produkten mit folgenden Daten:
@@ -39,10 +39,15 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
     * ggf. Rahmenvertrag auswählen
   * Bestelldatum (Bestellung in x Tagen abschicken)
 * Vorlagen für wiederkehrende Bestellungen
-
-#### Bestellungen an Lieferanten schicken
+* _Export-Funktionen_: PDF, CSV, JSON, Excel, ...
+  * PDF: Zum Ausdrucken
+  * CSV, JSON: für nicht eingebundene Lieferanten API
+  * ...
+  * E-Mail Export Funktion: Vorgefertigte E-Mail für E-Mail-Verkehr mit nicht eingebundenem Lieferanten
 
 #### Bestellvorschläge generieren
+
+#### Bestellungen an Lieferanten schicken
 
 #### Bestellstatus
 
@@ -51,3 +56,6 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
 #### Produktpflege
 
 #### Systemübergreifende Kompatibilität
+
+### 🆘 Drittanbieterkomponenten
+* Exportfunktionen für PDF, CSV, JSON, Excel durch Drittanbieter App
