@@ -1,6 +1,6 @@
 ### Frontend
 * NFC Scanner mit Bildschirm zur Anzeige einer Nachricht beim Scannen bzw. zum Bestätigen
-* Mitarbeiter checked sich Badge ein und aus
+* Mitarbeiter checked sich mit Badge ein und aus
 * (optional: screen der heutige Arbeitszeit anzeigt)
 
 ### Backend
