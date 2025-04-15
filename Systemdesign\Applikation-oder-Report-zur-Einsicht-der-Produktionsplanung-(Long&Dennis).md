@@ -39,5 +39,5 @@
 
 # 2. Mockup
 
-##Produktionsplan
+## Produktionsplan
 ![image](https://github.com/user-attachments/assets/8073cf55-1df2-4ef6-bef4-cb28cd0790f0)
