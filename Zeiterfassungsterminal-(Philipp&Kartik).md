@@ -11,8 +11,8 @@
 * (optional: bei checkout rechne heutige Arbeitszeit aus)
 
 ### DB in/out Anforderungen:
-* checkout Tabelle mit timestamps
-* Check-In Tabelle mit timestamps
+* Checkout Tabelle mit Datum+Uhrzeit
+* Check-In Tabelle mit Datum+Uhrzeit
 * Zugriff auf beide Tabellen
 
 
