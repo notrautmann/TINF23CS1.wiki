@@ -9,6 +9,10 @@
 - Alle Feedback-Einträge müssen filterbar und übersichtlich in einer Liste einsehbar sein
 - Jeder Feedback-Eintrag muss in Detail einsehbar sein
 # Umsetzung
+## Funktionsbeschreibung
+- Feedbackaufnahme
+- Feedbackverwaltung
+- Reporting/Dashboard für C-Level
 ## View
 ### Input-View
 - Nur eine Ansicht, die Selbe für Kunden und Mitarbeiter
@@ -20,12 +24,20 @@
   - Inhalt der Bestellung
 - Detail View
   - Alle Details der Bestellung
+## Input
+- Feedbackdaten von Kunden/Mitarbeitern
+- Bestelldetails aus der Bestellungsverwaltung
+## Output
+- Feedbackdetails
 ## Schnittstellen
 - Bestellungs-Informationen abrufen
 - Feedback-Informationen persistent speichern -> Datenbank
 - Feedback-Informationen für andere Prozesse abrufbar machen -> API
 - Graphische Benutzeroberflächen (Kundenpanel im Verkaufsraum und/oder Website, Adminpanel im ERP/Website/...)
-
+## Verknüpfung mit anderen Systemkomponenten
+- Applikation zur Pflege von Kundenbestellungen (B2B und Endkunden)
+- Datenbank
+- (Kundenpanel, Tablet iwas???)
 ### Kaufenden-/Verkaufendenansicht(*innen)
 ![image](https://github.com/user-attachments/assets/cab16d71-7fd0-40de-a1ad-33bf9035856a)
 ### Adminpanel
