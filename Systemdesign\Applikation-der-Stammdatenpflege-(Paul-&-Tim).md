@@ -19,4 +19,42 @@
   * Lieferanten
     * ID, Name d. Firma, Adresse, Ansprechpartner, Telefonnummer, E-Mail, angebotene Produkte
 
+# Woher kommen die Informationen?
+| Bereich        | Quelle der Informationen                             |
+|----------------|------------------------------------------------------|
+| Kunden         | Direkt bei Anmeldung im Laden / Online               |
+| Mitarbeitende  | Personalakte, Bewerbungen                            |
+| Produkte       | Bäckermeisterin, Produktentwicklung                  |
+| Lieferanten    | Verträge, Geschäftsbeziehungen, E-Mail-Kontakt       |
 
+# Design
+Farbschema: Helles Hintergrund-Layout mit klaren Kontrastfarben (z. B. Blau für Buttons, Grau für Tabellen) \
+Buttons: Abgerundet, modern (Material Design-Stil) \
+Icons: unterstützend (z. B. 🧑‍🍳 für Bäcker, 📦 für Produkte) \
+
+# Dokumentation & Historie
+
+- **Versionierung von Datensätzen** (z. B. alte Preise oder inaktive Produkte sichtbar halten)
+- **Änderungsprotokolle**: Wer hat wann was geändert?
+- **Exportfunktion** (PDF, Excel, vlt. Steuerberater)
+- **Protokolle zur Nachvollziehbarkeit** für Rückverfolgung
+
+---
+
+# Funktionsweise & Anforderungen
+
+- **Login mit Rollen**: Nur befugte Rollen dürfen bestimmte Daten ändern
+- **Validierung der Eingaben** (z. B. Pflichtfelder, Preis > 0)
+- **Datenbankanbindung** für zentrale Speicherung
+- **Responsive Design** (für Tablet und Computer)
+- **Benutzerfreundliche Oberfläche**
+
+---
+
+# Benutzerrollen & Rechte
+
+| Rolle           | Rechte in der Stammdatenpflege                  |
+|------------------|-------------------------------------------------|
+| Geschäftsleiter  | Alle Stammdaten lesen und schreiben            |
+| Bäckermeisterin  | Produkte lesen und bearbeiten                  |
+| Kassierer        | Kundenstammdaten anlegen und ändern            |
