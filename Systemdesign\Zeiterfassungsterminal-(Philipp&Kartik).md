@@ -13,7 +13,11 @@
 
 ### DB in/out Anforderungen:
 * Checkout Tabelle mit Datum+Uhrzeit
+* Benutzer Tabelle (Badge-ID + Mitarbeiter ID + Mitarbeiter Name)
 * Check-In Tabelle mit Datum+Uhrzeit
-* Zugriff auf beide Tabellen
+* Zugriff auf alle Tabellen
+
+
+
 
 
