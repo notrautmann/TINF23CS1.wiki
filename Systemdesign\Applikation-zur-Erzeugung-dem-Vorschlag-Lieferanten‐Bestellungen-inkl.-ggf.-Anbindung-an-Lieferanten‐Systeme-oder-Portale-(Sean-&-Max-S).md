@@ -67,6 +67,7 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
   * Bestellstatus automatisiert anpassen
 * Übersicht über Bestellungen über eine Datenbank
   * Filter für aktive/laufende Bestellungen, abgeschlossene Bestellungen, etc.
+  * _Rechnungen an abgeschlossene Bestellen hängen_
 * UI: Einfache Handhabung von abgeschickten Bestellungen
   * z.B. Stornierung über einen Button, alle Daten anzeigen lassen, ...
 
@@ -97,10 +98,11 @@ Durch die mäßige Relevanz von IT bei einer Bäckerfiliale kann man einen (oder
 
 ### 🆘 Drittanbieterkomponenten
 **Interne Schnittstellen**:
-* Interner Lagerbestand
+* [Interner Lagerbestand](https://github.com/notrautmann/TINF23CS1/wiki/Systemdesign%5CApplikation-zur-Pflege-von-Lagerbewegungen-und-Produktionsr%C3%BCckmeldungen-(Noah&Nico))
   * Anhand von aktuellen Lagerbeständen Vorschläge generieren: Interne Schnittstelle zum Bestandsmanagement
   * Daten aus dem Lagerbestand übernehmen
-* API-Schnittstellen für Lieferanten (*Wir** stellen bereit)
+* API-Schnittstellen für Lieferanten (**Wir** stellen bereit)
+* [Rechnungen von abgeschlossenen Bestellungen](https://github.com/notrautmann/TINF23CS1/wiki/Systemdesign%5CApplikation-zur-Erstellung-von-Rechnungen-und-Abrechnungen-(Kilian&David))
 
 **Externe Schnittstellen**:
 * Exportfunktionen für PDF, CSV, JSON, Excel durch Drittanbieter App
