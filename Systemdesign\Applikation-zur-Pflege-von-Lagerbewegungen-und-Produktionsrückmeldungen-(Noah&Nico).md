@@ -46,7 +46,14 @@ Die Applikation soll Lagerbewegungen (Warenein- und -ausgänge, Umlagerungen, In
 
 ## Mockup
 
+### Lagersystem
+
+Eine Übersichtliche Darstellung vorhandener Produkte im Lager, dessen Bestand man manuell und benutzerfreundlich bearbeiten kann.
+
 ![Top 3](https://github.com/user-attachments/assets/047d5983-42df-409b-93b5-d3097a0c8cfc)
 
-![Top 3 (1)](https://github.com/user-attachments/assets/670a96f3-d6eb-413d-8e60-970ab4f290a6)
+### Lagerbewegungen
 
+Eine Übersicht der Ein- und Ausgänge von Produkten in den letzten 24 Stunden. Zusätzlich die Möglichkeit verbrauchte Ressourcen und produzierte Produkte genauer aufzulisten bzw. zu exportieren.
+
+![Top 3 (1)](https://github.com/user-attachments/assets/670a96f3-d6eb-413d-8e60-970ab4f290a6)
