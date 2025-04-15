@@ -4,7 +4,7 @@ flowchart TD;
     start[Warenanlieferung];
     check{Barcode vorhanden und lesbar?}
     scan[Scan];
-    manual[Manuelle Eingabe];
+    manual[Manuelle Eingabe Userinterface];
     scanInterface[Schnittstelle Applikation];
     checkAPI{EAN erwartet?};
     accept[Ware akzeptieren];
