@@ -7,7 +7,7 @@
 
 ## Informationen die vom System benötigt werden
 ### Stammdaten
-- Produkte (Preise & Steuern, Allergene)
+- Produkte (Preise & Steuern, Allergene, Art.-Nr.)
 - Zahlungsmethoden
 - Mitarbeiterinfo
 
