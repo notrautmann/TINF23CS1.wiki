@@ -45,7 +45,24 @@
   * Bestellungen in benötigte Formate konvertieren und weitergeben
   * Evtl. bei relevanten Events Benachrichtigungen an interessierte Komponenten senden
 
+## Benötigte Daten
 
-### Mock-UI
-![Bestellungen drawio](https://github.com/user-attachments/assets/071d5348-19ec-48fb-8ffa-df9ed143478c)
+### Aus dem System
+
+* Aktuelle Produktliste
+* Filialen
+* Komponenten, die an Änderungen interessiert sind
+
+### Von dem Benutzer
+
+* Name des Kunden
+* Art des Kunden
+* Abholdatum und -zeit der Bestellung
+* Serienmuster (-> Wiederkehrende Bestellungen)
+* Bestellte Produkte und Anzahlen
+* Anmerkungen zu Bestellungen
+
+## Mock-UI
+
+![Bestellungen drawio](https://github.com/user-attachments/assets/93c5fc59-dd64-4410-b45f-8bc119a8edf5)
 
