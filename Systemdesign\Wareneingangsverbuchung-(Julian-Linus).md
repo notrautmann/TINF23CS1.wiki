@@ -15,6 +15,7 @@
 
 2. Manuelle Buchung
     * Suche & Auswahl der Ware (Zutat) in der Bestellung über Name, EAN oder aus Liste der gesamten Bestellung
+    * Option Ware zu akzeptieren / abzulehnen, wenn beschädigt, falsch geliefert o.ä.
 
 
 ## Workflow
