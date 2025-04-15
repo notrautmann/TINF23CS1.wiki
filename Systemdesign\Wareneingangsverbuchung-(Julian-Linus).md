@@ -11,7 +11,7 @@
 ```mermaid
 flowchart TD;
     start[Warenanlieferung];
-    vendor[Auswahl Lieferant im UI];
+    vendor[Auswahl Bestellung im UI];
     check{Barcode vorhanden und lesbar?}
     scan[Scan];
     manual[Manuelle Eingabe UI];
