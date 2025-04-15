@@ -34,7 +34,7 @@
 
 ## Informationen die durch das Kassensystem erfasst und an das backend System weitergeleitet werden müssen
 |Datenart | Beschreibung
-|-|
+|-|-
 |Verkaufsbelege (Bon) | Produkt, Menge, Preis, Steuer, Zahlungsart, Zeitstempel
 |Zahlungsvorgänge | Typ, Betrag, Zahlungsanbieter-Referenz (bei Karte)
 |Kundenfeedback / Reklamation | Kommentar, Grund, bezogenes Produkt
