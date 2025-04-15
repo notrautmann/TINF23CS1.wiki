@@ -55,17 +55,6 @@ Neue Rechnung erstellen
 Tagesabschluss Ansicht
 <img width="1043" alt="image" src="https://github.com/user-attachments/assets/fb8b4b95-a37e-416b-bb90-c0f081251534" />
 
-# Technische Umsetzung
-
-**Architektur:** Web-Client mit REST-API und SQL-Datenbank.  
-**Stack:** React/Vue, Node.js/Django, PostgreSQL/MySQL, JWT.  
-**Funktionen:** PDF-Erstellung, CSV/DATEV-Export, Rollenverwaltung.  
-**Sicherheit:** HTTPS, XSS/CSRF/SQLi-Schutz, Logging.  
-**Wartung:** Modular, API-first, Swagger-Doku, Monitoring.  
-**Backups:** Täglich + manueller Export.  
-**Schnittstellen:** Kassensysteme, DATEV, Webhooks.
-
-
 # Verknüpfungen mit anderen Modulen
 
 | Systemkomponente  | Integrationen |
