@@ -1,7 +1,7 @@
 # Funktionsumfang der Applikation
 
 1. Rechnungserstellung
-> Automatische Rechnungserstellung
+> * Automatische Rechnungserstellung
 > Vorbestellungsrechnungen
 2. Abrechnungsfunktionen
 > Tagesabschluss
