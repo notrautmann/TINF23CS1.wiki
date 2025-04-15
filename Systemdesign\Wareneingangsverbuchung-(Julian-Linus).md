@@ -7,7 +7,7 @@ flowchart TD;
     manual[Manuelle Eingabe Userinterface];
     scanInterface[Schnittstelle Applikation];
     checkAPI{EAN erwartet?};
-    accept[Ware akzeptieren];
+    accept[Ware einbuchen];
     deny[Ware ablehnen];
     checkManual{Ware einbuchen?};
     start-->check;
