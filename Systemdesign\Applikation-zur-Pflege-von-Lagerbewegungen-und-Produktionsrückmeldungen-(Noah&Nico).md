@@ -9,9 +9,9 @@ Die Applikation soll Lagerbewegungen (Warenein- und -ausgänge, Umlagerungen, In
 
 * Manuelle Eingabe durch Mitarbeitende (z.B. über PC, Tablet, Scanner)
 
-* Import von Lieferantendaten (z.B. CSV, Schnittstellen zu ERP/POS)
+* Import von [Lieferantendaten](https://github.com/notrautmann/TINF23CS1/wiki/Systemdesign%5CWareneingangsverbuchung-(Julian-Linus)) (z.B. CSV, Schnittstellen zu ERP/POS)
 
-* Import von Produktionsdaten aus der Produktionsplanung (z.B. Produktionsmengen)
+* Import von [Produktionsdaten](https://github.com/notrautmann/TINF23CS1/wiki/Systemdesign%5CApplikation-oder-Report-zur-Einsicht-der-Produktionsplanung-(Long&Dennis)) aus der Produktionsplanung (z.B. Produktionsmengen)
 
 ### Output:
 
