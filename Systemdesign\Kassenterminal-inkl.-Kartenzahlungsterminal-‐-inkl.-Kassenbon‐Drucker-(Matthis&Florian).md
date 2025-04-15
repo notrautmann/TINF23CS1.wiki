@@ -26,17 +26,15 @@
 ## Informationen die vom System benötigt werden
 |Datenquelle | Art der Daten | Beschreibung
 |-|-|-
-|Produkt-Stammdaten | Name, Preis, Steuersatz, Allergene | Für Auswahl und Anzeige auf dem Terminal
-|Kundendaten (optional) | Kunden-ID, Vorbestellung, Rabatt/Gutscheine | B2B, Vorbestellungen
+|Produktdaten | Name, Preis, Steuersatz, Allergene | Für Auswahl und Anzeige auf dem Terminal
+|Kundendaten | Kunden-ID, Vorbestellung, Rabatt/Gutscheine | B2B, Vorbestellungen
 |Mitarbeiterdaten | Schicht-Zuordnung, Berechtigung | Für Zugangssteuerung zur Kasse
-|Rezepte/Zutaten (indirekt) | Allergen-Hinweis, Rückverfolgbarkeit | Für Kundeninformation
 |Zahlungsmethoden | Erlaubte Optionen | z. B. Bar, Girocard, Kreditkarte, Apple Pay, etc. 
 
 ## Informationen die durch das Kassensystem erfasst und an das backend System weitergeleitet werden müssen
 |Datenart | Beschreibung
 |-|-
-|Verkaufsbelege (Bon) | Produkt, Menge, Preis, Steuer, Zahlungsart, Zeitstempel
 |Zahlungsvorgänge | Typ, Betrag, Zahlungsanbieter-Referenz (bei Karte)
 |Kundenfeedback / Reklamation | Kommentar, Grund, bezogenes Produkt
 |Kassenabschluss / Tagesabschluss | Summe Bar / Karte, Differenz, Stornos
-|Mitarbeiter-Zeiterfassung (optional) | Login / Logout-Zeitpunkt, Kassen-ID
+|Mitarbeiter-Erfassung | Login / Logout-Zeitpunkt, Kassen-ID
