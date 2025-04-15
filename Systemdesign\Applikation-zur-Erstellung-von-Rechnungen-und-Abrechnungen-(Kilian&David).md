@@ -47,6 +47,7 @@
 | Entwickler  | Zugriff für Wartungsarbeiten und Erweiterungsarbeiten an dem Modul  |
 
 # UI/UX Mockup
+![UI-UX-Mockup](https://github.com/user-attachments/assets/155b125f-c70b-42c1-9322-e972e5a6d953)
 
 # Technische Umsetzung
 
