@@ -2,8 +2,8 @@
 
 | Kernfunktion  | Funktionen |
 | ------------- | ------------- |
-| Rechnungserstellung  | Automatische Rechnungserstellung <br> Vorbestellungsrechnungen  |
-| Abrechnungsfunktionen  | Tagesabschluss  |
+| Rechnungserstellung  | Automatische Rechnungserstellung <br> Manuelle Rechnungserstellung <br> Vorbestellungsrechnungen  |
+| Abrechnungsfunktionen  | Tagesabschluss <br> Storno- & Gutschriftfunktion  |
 | Export- und Reporting  | Exportmöglichkeiten für den Steuerberater <br> Rechnungsübersichten <br> Umsatzanalyse  |
 | Schnittstelle mit anderen Systemkomponenten  |   |
 
@@ -35,6 +35,7 @@
 - Kundendaten (für Geschäftskunden) 
 - Produktdaten (Preis, Produktliste, ...)
 - Steuerliche Daten (MwSt., ...)
+- Zahlungsinformationen (Bankverbindung, ...)
 
 # Berechtigungskonzept
 
