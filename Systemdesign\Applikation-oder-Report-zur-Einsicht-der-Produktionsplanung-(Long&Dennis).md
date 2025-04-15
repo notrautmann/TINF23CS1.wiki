@@ -36,6 +36,15 @@
    * Grundlage für Verbesserung der Produktionsabläufe und Minimierung von Engpässen
 
 ## 1.3 Technische Aspekte
+* **Integration**
+  * Verbindung zur Lagerverwaltung (Zutatenverfügbarkeit) und Kassensystem (Produktinformationen, Preise, ggf. Bestellungen)
+  * Nutzer- und Rollenverwaltung (Mitarbeitende haben unterschiedliche Berechtigungen und Sichten)
+* **Benutzerfreundlichkeit**
+  * Verständliches UI, das auf schnelle Reaktionszeiten und Übersichtlichkeit ausgelegt ist
+  * Mobile- bzw. Tablet-fähig (bspw. für Mitarbeitende, die direkt in der Backstube auf einem Tablet prüfen wollen, was als nächstes zu tun ist)
+* **Datensicherheit**
+  * Zugriffssteuerung (nur befugte Personen können Produktionsdaten sehen und verändern)
+  * Protokollierung von Statusänderungen (Wer hat wann den Auftrag als „fertig“ markiert?)
 
 # 2. Mockup
 
