@@ -50,6 +50,13 @@
 
 # Technische Umsetzung
 
-# Weitere Überlegungen
-
 # Verknüpfungen mit anderen Modulen
+
+| Systemkomponente  | Integrationen |
+| ------------- | ------------- |
+| Kassenterminal  | Übertragung der Daten zur Rechnungserstellung <br> Rechnungsgenerierung |
+| Stammdatenpflege  | Import von Kunden- und Produktdaten <br> Synchronisierung bei Änderungen  |
+| Kundenbestellungen  | Rechnungserstellung bei Vorbestellungen <br> Bestellungsverwaltung  |
+| Workflow zum Import von Eingangs-Rechnungen  | Abgleich zwischen ausgestellten und eingegangenen Rechnungen <br> Synchronisierung der Zahlungen |
+
+# Weitere Überlegungen
