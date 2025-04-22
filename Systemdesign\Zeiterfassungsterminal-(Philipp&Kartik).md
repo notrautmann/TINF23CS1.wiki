@@ -1,6 +1,6 @@
 ### Hardware nötig
 * 2 x RFID-Terminal (https://www.amazon.de/Neuftech-Reader-Kartenleseger%C3%A4t-Kartenleser-Kontaktlos/dp/B018OYOR3E?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A1OF8IFZNB6IFO billig, einfach zu impelemtieren)(für admin hinzufügen zur DB, für check-in checkout)
-* RFID-Karten (https://amzn.eu/d/1mrza1U billig, einfach)
+* RFID-Karten (https://amzn.eu/d/1mrza1U billig, einfach)(gleiche wie bei Kassen Login)
 
 ### Frontend
 * NFC Scanner mit Bildschirm zur Anzeige einer Nachricht beim Scannen bzw. zum Bestätigen
