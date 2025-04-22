@@ -11,10 +11,9 @@
 * gibt eine Rückmeldung an den Scanner zurück
 
 #### DB Datenstruktur Anforderungen:
-* Checkout Tabelle mit Datum+Uhrzeit
-* Benutzer Tabelle (Badge-ID + Mitarbeiter ID + Mitarbeiter Name)
-* Check-In Tabelle mit Datum+Uhrzeit
-* Zugriff auf alle Tabellen, auch durch das allgemeine ERP Portal
+* Checkin/Checkout Tabelle mit Timestamps + Badge-ID
+* Benutzer Tabelle (Badge-ID + Mitarbeiter ID)
+* Zugriff auf Mitarbeiter + Badge Tabellen, um Verifizierung durchzuführen
 
 ### Übersicht der Komponenten
 
