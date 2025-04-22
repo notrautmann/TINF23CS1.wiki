@@ -1,6 +1,6 @@
 ## Ziel
 
-Nach einem Login mit Mitarbeiter-ID und Passwort soll die Applikation Lagerbewegungen (Warenein- und -ausgänge, Umlagerungen, Inventuren) sowie Produktionsrückmeldungen (z.B. produzierte Mengen, Ausschuss, Verbrauch von Rohstoffen) effizient und benutzerfreundlich erfassen, verwalten und auswerten können.
+Nach einem Login mit Mitarbeiter-ID und Passwort soll die Applikation Lagerbewegungen (Warenein- und -ausgänge, Umlagerungen, Inventuren) sowie Produktionsrückmeldungen (produzierte Mengen, Ausschuss, Verbrauch von Rohstoffen) effizient und benutzerfreundlich erfassen, verwalten und auswerten können.
 
 
 ## Ein- und Ausgabedaten
@@ -11,13 +11,13 @@ Nach einem Login mit Mitarbeiter-ID und Passwort soll die Applikation Lagerbeweg
 
 * Import von [Lieferantendaten](https://github.com/notrautmann/TINF23CS1/wiki/Systemdesign%5CWareneingangsverbuchung-(Julian-Linus)) (z.B. Schnittstellen zu ERP/POS)
 
-* Import von [Produktionsdaten](https://github.com/notrautmann/TINF23CS1/wiki/Systemdesign%5CApplikation-oder-Report-zur-Einsicht-der-Produktionsplanung-(Long&Dennis)) aus der Produktionsplanung (z.B. Produktionsmengen usw.)
+* Import von [Produktionsdaten](https://github.com/notrautmann/TINF23CS1/wiki/Systemdesign%5CApplikation-oder-Report-zur-Einsicht-der-Produktionsplanung-(Long&Dennis)) aus der Produktionsplanung (Produktionsmengen usw.)
 
 ### Output:
 
 * Aktuelle Lagerbestände (Rohstoffe, Halbfertig- und Fertigprodukte)
 
-* Produktionsberichte (z.B. produzierte Mengen, Ausschuss, Verbrauch)
+* Produktionsberichte (produzierte Mengen, Ausschuss, Verbrauch,...)
 
 * Bestellvorschläge und Warnungen bei Unterschreitung von Mindestbeständen
 
