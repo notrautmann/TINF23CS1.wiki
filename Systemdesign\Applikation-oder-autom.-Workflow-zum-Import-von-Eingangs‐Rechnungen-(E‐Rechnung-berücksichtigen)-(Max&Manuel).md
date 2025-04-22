@@ -24,21 +24,28 @@ Verwende PHP (zugferd library gibt es nur für PHP)
 
 ## Flow
 
-Supplier sendet Rechnungsmail (xRechnung, ZUGFeRD, Factur-X)
-                        |
-                        v
-        Mail wird geparsed, Eintrag in DB hinzugefügt
+```
+Supplier sendet Rechnungsmail   Manuelle Rechnung wird erstellt
+              |                             (Frontend)
+              |                               |
+              v                               v
+        Mail wird geparsed                  API Aufruf
+(unterstützt xRechnung,ZUGFeRD, Factur-X)     |
+              |                               |
+              v                               |
+              Eintrag in DB hinzugefügt <-----+
                         |
                         v
             Rechnung wird im Frontend angezeigt
     (eventuell Warnung im Frontend bei unbekannten Supplier)
                         |
                         v
-            (wenn Rechnung beglichen wird)
+         (Frontend fordert Rechnungsbegleichung)
                 API aufruf mit invoiceID
                         |
                         v
         tätige Zahlung mit payment provider (stripe?)
+```
 
 ## APIs
 
