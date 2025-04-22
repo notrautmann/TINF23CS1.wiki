@@ -1,5 +1,5 @@
 ## Requirements
-### Daten im System
+### Lesezugriff auf Daten im System
 * Zutaten mit EAN
     * Annahme: Jedes Produkt hat eine EAN und damit automatisch eine Mengeneinheit, da verschiedene Packungsgrößen unterschiedliche EANs haben
     * Jede EAN darf nur einmal vergeben sein
@@ -7,7 +7,7 @@
     * Einem Lieferanten zugewiesen
     * Zutaten inklusive Menge
 
-### Verbindung im System
+### Schreibzugriff auf Daten im System
 * Bestellung: ausstehende Ware aktualisieren
 * Lagerbestand: pro Zutat erhöhen
 
@@ -18,10 +18,10 @@
 
 ## UI Funktionen
 1. Auswahl Lieferant / Bestellung
-    * Lieferant / Bestellung soll auf Basis des Namen, Bestell-Nr. oder der EAN eines gelieferten Produktes gesucht und ausgewählt werden, damit die Wareneingänge der korrekten Bestellung zugeordnet werden.
+    * Lieferant / Bestellung soll auf Basis des Namen des Lieferanten, Bestell-Nr. oder der EAN eines gelieferten Produktes gesucht und ausgewählt werden, damit die Wareneingänge der korrekten Bestellung zugeordnet werden.
 
 2. Manuelle Buchung
-    * Suche & Auswahl der Ware (Zutat) in der Bestellung über Name, EAN oder aus Liste der gesamten Bestellung
+    * Suche & Auswahl der Ware (Zutat) in der Bestellung über Name des Artikels, EAN oder aus Liste der gesamten Bestellung
     * Option Ware zu akzeptieren / abzulehnen, wenn beschädigt, falsch geliefert o.ä.
 
 
@@ -34,7 +34,7 @@ flowchart TD;
     scan[Scan];
     manual[Manuelle Eingabe UI];
     scanInterface[Schnittstelle Applikation];
-    checkAPI{EAN erwartet?};
+    checkAPI{Produkt in Bestellung und Bestellmenge noch nicht komplett verbucht?};
     accept[Ware einbuchen];
     deny[Ware ablehnen];
     checkManual{Ware einbuchen?};
