@@ -39,12 +39,18 @@
 ## Übergeben von Bestellungen an andere Komponenten
 
 ### Anwendung muss
+* in Echtzeit Änderungen an Bestellungen mitteilen können
+  * bietet Applikationen eine API zur Subskription an
+  * Komponenten melden Bedarf und Zeitraum an, für welchen sie Änderungen benötigen ("Bestellungen innerhalb der kommenden Woche")
+  * Gibt es Änderungen an Bestellungen innerhalb des Zeitraums, übergibt Anwendung die ID der geänderten Bestellung an interessierte Komponenten
+  * diese können geänderte Bestellung anhand der ID von der DB abrufen
+  * relevant für [Produktionsplan](https://github.com/notrautmann/TINF23CS1/wiki/Systemdesign%5CApplikation-Produktions‐-&-Schichtplanung-(Marius-&-Maurice))
 
-* Schnittstelle(n) anbieten entsprechend des Bedarfs der anderen Komponenten
-  * Relevante Bestellungen aus der Datenbank laden
-  * Bestellungen in benötigte Formate konvertieren und weitergeben
-  * Evtl. bei relevanten Events Benachrichtigungen an interessierte Komponenten senden
-
+* Schnittstelle zur Datenbank anbieten
+  * lädt anhand von Bestellungs-ID einen Einträge DB
+  * Alternativ: anhand eines Zeitfensters eine Liste an Einträgen aus der DB
+  * gibt Ergebnis der DB an aufrufende Funktion zurück
+ 
 ## Benötigte Daten
 
 ### Aus dem System
