@@ -1,6 +1,6 @@
 ## Ziel
 
-Die Applikation soll Lagerbewegungen (Warenein- und -ausgänge, Umlagerungen, Inventuren) sowie Produktionsrückmeldungen (z.B. produzierte Mengen, Ausschuss, Verbrauch von Rohstoffen) effizient und benutzerfreundlich erfassen, verwalten und auswerten.
+Nach einem Login mit Mitarbeiter-ID und Passwort soll die Applikation Lagerbewegungen (Warenein- und -ausgänge, Umlagerungen, Inventuren) sowie Produktionsrückmeldungen (z.B. produzierte Mengen, Ausschuss, Verbrauch von Rohstoffen) effizient und benutzerfreundlich erfassen, verwalten und auswerten können.
 
 
 ## Ein- und Ausgabedaten
