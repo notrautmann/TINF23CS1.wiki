@@ -33,6 +33,7 @@
 ### Anwendung muss
 
 * Relevante Bestellungen aus der Datenbank laden können (nur Bestellungen laden, die noch ausgeliefert werden müssen)
+* Bestellungen filtern können (nur Bestellungen von Kunde x anzeigen)
 * Bestellungen sortieren können (Name des Kunden, Lieferdatum, weitere Eigenschaften einer Bestellung)
 * Bestellungen vereinfacht anzeigen können (zusammenfassende Übersicht der Bestellung _siehe Mock-UI_)
 
