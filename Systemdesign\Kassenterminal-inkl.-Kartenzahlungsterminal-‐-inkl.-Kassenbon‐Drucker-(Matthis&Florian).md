@@ -15,8 +15,7 @@
 - Login und Logout durch RFID Chip an der Kasse
 - Revisionssicherheit --> Kassenbons müssen gespeichert werden (GoBD konform)
 - Tagesabschluss-Funktion --> Mitarbeiter macht Schichtende inkl. Zählung
-- Produktfilter / Schnellsuche --> Für Bedienung mit vielen Produkten (siehe Zeichnung)
-- Manuelle Produkt Suche über verschiedene Kategorien 
+- Produktfilter / Schnellsuche mithilfe von Kategorien --> Für Bedienung mit vielen Produkten (siehe Zeichnung)
 
 
 ### Funktionen für die Verkäufer/in
