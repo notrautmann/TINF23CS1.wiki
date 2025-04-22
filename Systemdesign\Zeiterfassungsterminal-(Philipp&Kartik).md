@@ -6,7 +6,7 @@
 ### Backend
 #### Zeitnehmer Software
 * nimmt Badge-ID mit Timestamp entgegen
-* enthält Prüfmechanismen bezüglich der Arbeitszeit und Gültigkeit des Ausweises
+* überprüft Gültigkeit des Ausweises
 * leitet Daten an DB weiter
 * gibt eine Rückmeldung an den Scanner zurück
 
