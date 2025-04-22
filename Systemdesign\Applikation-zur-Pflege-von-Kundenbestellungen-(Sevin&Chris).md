@@ -71,3 +71,7 @@ Keine. Selbstständige Implementierung.
 
 ![Bestellungen drawio](https://github.com/user-attachments/assets/93c5fc59-dd64-4410-b45f-8bc119a8edf5)
 
+#### Todo: Verbesserungen
+* Idee: Suchfunktion hinzufügen ?
+* Mit Teams zu anderen Komponenten austauschen, ob und wie sie die Daten von uns brauchen -> wenn sie selber aus Datenbank holen, ist es nicht unser Problem
+* Bei Bestellungsübersicht-Mockup mehr Zeilen hinzufügen (Variation: Datum mit unterschiedlich vielen Ziffern, B2B Bestellung (wiederkehrend))
