@@ -11,7 +11,7 @@
 - Kassenbondrucker integriert in der Kasse oder extern verbunden
 -> [Bondrucker](https://orderman.com/wp-content/uploads/Orderman_Pulse_ST20ST30-DE-1.pdf)
 
-### Funktionen
+### Funktionen für die Kassenverwaltung (automatisiert)
 | Funktion | Beschreibung
 |-|-
 | Revisionssicherheit | Kassenbons müssen gespeichert werden (GoBD konform)
@@ -22,6 +22,15 @@
 | Mehrwertsteuer korrekt anzeigen | Unterschiedlich je nach Produkt (z. B. 7 %/19 %)
 | Allergenanzeige / Inhaltsstoffe abrufbar | Per QR-Code auf Bon
 
+### Funktionen für die Verkäufer/in
+- Produktfilter / Schnellsuche --> Für Bedienung mit vielen Produkten
+- Möglichkeit Preise direkt einzugeben --> 
+- Vorbestellungen verwalten --> Vorbestellungen ins System aufnehmen, abhaken wenn abgeholt
+
+
+### Funktionen für die Bondruckung
+- Mehrwertsteuer korrekt anzeigen --> Unterschiedlich je nach Produkt (z. B. 7 %/19 %)
+- Allergenanzeige / Inhaltsstoffe abrufbar --> Per QR-Code auf Bon
 
 ## Informationen die vom System benötigt werden
 |Datenquelle | Art der Daten | Beschreibung
