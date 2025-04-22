@@ -69,7 +69,7 @@ Keine. Selbstständige Implementierung.
 
 ## Mock-UIs
 
-![Bestellungen drawio](https://github.com/user-attachments/assets/93c5fc59-dd64-4410-b45f-8bc119a8edf5)
+![Bestellungen drawio](https://github.com/user-attachments/assets/71e8e10a-4ef2-4578-8520-38010a188bf9)
 
 #### Todo: Verbesserungen
 * Idee: Suchfunktion hinzufügen ?
