@@ -34,7 +34,7 @@
 
 * Relevante Bestellungen aus der Datenbank laden können (Fokus auf den Bestellungen, die als nächstes ausgeliefert werden müssen)
 * Bestellungen sortieren können (Name des Kunden, Lieferdatum, weitere Eigenschaften einer Bestellung)
-* Bestellungen vereinfacht anzeigen können (zusammenfassende Übersicht der Bestellung _siehe Mock-UI_
+* Bestellungen vereinfacht anzeigen können (zusammenfassende Übersicht der Bestellung _siehe Mock-UI_)
 
 ## Übergeben von Bestellungen an andere Komponenten
 
