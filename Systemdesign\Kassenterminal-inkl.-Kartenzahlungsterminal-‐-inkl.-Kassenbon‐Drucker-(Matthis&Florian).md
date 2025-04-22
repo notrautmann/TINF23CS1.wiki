@@ -22,6 +22,7 @@
 - Produktfilter / Schnellsuche --> Für Bedienung mit vielen Produkten
 - Möglichkeit Preise direkt einzugeben --> 
 - Vorbestellungen verwalten --> Vorbestellungen ins System aufnehmen, abhaken wenn abgeholt
+- Kundenfeedback Funktion --> Mitarbeiter muss Feedback ins System laden
 
 
 ### Funktionen für die Bondruckung
