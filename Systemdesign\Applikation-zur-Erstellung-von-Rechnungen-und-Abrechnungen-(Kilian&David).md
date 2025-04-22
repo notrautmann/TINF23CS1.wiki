@@ -1,11 +1,11 @@
 # Funktionsumfang der Applikation
 
-| Kernfunktion  | Funktionen |
-| ------------- | ------------- |
-| Rechnungserstellung  | Automatische Rechnungserstellung <br> Manuelle Rechnungserstellung <br> Vorbestellungsrechnungen  |
-| Abrechnungsfunktionen  | Tagesabschluss <br> Storno- & Gutschriftfunktion  |
-| Export- und Reporting  | Exportmöglichkeiten für den Steuerberater <br> Rechnungsübersichten <br> Umsatzanalyse  |
-| Schnittstelle mit anderen Systemkomponenten  |   |
+| Kernfunktion | Funktionen und Beschreibung |
+|:-------------|:-----------------------------|
+| Rechnungserstellung | Das System ermöglicht sowohl die automatische als auch die manuelle Erstellung von Rechnungen. Außerdem können Rechnungen speziell für Vorbestellungen erzeugt werden. |
+| Abrechnungsfunktionen | Am Ende eines Geschäftstages können Tagesabschlüsse erstellt werden. Zusätzlich bietet das System Funktionen zum Stornieren von Rechnungen und zur Ausstellung von Gutschriften. |
+| Export- und Reporting | Nutzer können Daten für den Steuerberater exportieren. Es gibt außerdem Übersichten über alle ausgestellten Rechnungen sowie Analysefunktionen, um Umsätze auszuwerten. |
+| Schnittstelle mit anderen Systemkomponenten | Die Applikation kann Daten mit anderen Teilen des Systems (z.B. Kassenterminal, Bestellverwaltung, Stammdatenpflege) austauschen und so einen reibungslosen Ablauf sicherstellen. |
 
 # Stakeholder & Anforderungen
 
@@ -58,11 +58,13 @@ Tagesabschluss Ansicht
 
 # Verknüpfungen mit anderen Modulen
 
-| Systemkomponente  | Integrationen |
-| ------------- | ------------- |
-| Kassenterminal  | Übertragung der Daten zur Rechnungserstellung <br> Rechnungsgenerierung |
-| Stammdatenpflege  | Import von Kunden- und Produktdaten <br> Synchronisierung bei Änderungen  |
-| Kundenbestellungen  | Rechnungserstellung bei Vorbestellungen <br> Bestellungsverwaltung  |
-| Workflow zum Import von Eingangs-Rechnungen  | Abgleich zwischen ausgestellten und eingegangenen Rechnungen <br> Synchronisierung der Zahlungen |
+| Systemkomponente | Integrationen | Kurzbeschreibung |
+|:-----------------|:--------------|:-----------------|
+| Kassenterminal | Übertragung der Verkaufsdaten zur Rechnungserstellung | Verkäufe werden automatisch an das Rechnungsmodul übergeben. |
+| Rechnungsgenerierung | Nutzung der Kassendaten und Bestellungen | Rechnungen werden auf Basis der Verkaufs- und Bestelldaten erstellt. |
+| Stammdatenpflege | Import und Synchronisierung von Kunden- und Produktdaten | Stammdaten (Kunden, Produkte) werden zentral gepflegt und bei Änderungen aktualisiert. |
+| Kundenbestellungen | Rechnungserstellung und Bestellungsverwaltung | Vorbestellungen führen automatisch zu Rechnungen und werden im System verwaltet. |
+| Workflow zum Import von Eingangs-Rechnungen | Abgleich ausgestellter und eingegangener Rechnungen, Synchronisation von Zahlungen | Rechnungen werden abgeglichen und Zahlungsstatus wird automatisch aktualisiert. |
+
 
 # Weitere Überlegungen
