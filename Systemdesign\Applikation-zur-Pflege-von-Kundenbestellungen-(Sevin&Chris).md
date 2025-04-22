@@ -40,7 +40,7 @@
 
 ### Anwendung muss
 * in Echtzeit Änderungen an Bestellungen mitteilen können
-  * bietet Applikationen eine API zur Subskription an
+  * bietet Komponenten eine API zur Subskription an
   * Komponenten melden Bedarf und Zeitraum an, für welchen sie Änderungen benötigen ("Bestellungen innerhalb der kommenden Woche")
   * Gibt es Änderungen an Bestellungen innerhalb des Zeitraums, übergibt Anwendung die ID der geänderten Bestellung an interessierte Komponenten
   * diese können geänderte Bestellung anhand der ID von der DB abrufen
