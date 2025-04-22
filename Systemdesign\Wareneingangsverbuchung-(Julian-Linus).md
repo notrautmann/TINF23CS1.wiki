@@ -2,6 +2,7 @@
 ### Daten im System
 * Zutaten mit EAN
     * Annahme: Jedes Produkt hat eine EAN und damit automatisch eine Mengeneinheit, da verschiedene Packungsgrößen unterschiedliche EANs haben
+    * Jede EAN darf nur einmal vergeben sein
 * Bestellungen (erwartete Ware)
     * Einem Lieferanten zugewiesen
     * Zutaten inklusive Menge
