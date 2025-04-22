@@ -22,6 +22,24 @@ Verwende PHP (zugferd library gibt es nur für PHP)
     - VAT
     - paymentTerms
 
+## Flow
+
+Supplier sendet Rechnungsmail (xRechnung, ZUGFeRD, Factur-X)
+                        |
+                        v
+        Mail wird geparsed, Eintrag in DB hinzugefügt
+                        |
+                        v
+            Rechnung wird im Frontend angezeigt
+    (eventuell Warnung im Frontend bei unbekannten Supplier)
+                        |
+                        v
+            (wenn Rechnung beglichen wird)
+                API aufruf mit invoiceID
+                        |
+                        v
+        tätige Zahlung mit payment provider (stripe?)
+
 ## APIs
 
 ### Mail Input
