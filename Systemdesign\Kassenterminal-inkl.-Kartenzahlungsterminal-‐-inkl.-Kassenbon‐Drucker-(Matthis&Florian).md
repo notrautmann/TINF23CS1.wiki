@@ -12,15 +12,12 @@
 -> [Bondrucker](https://orderman.com/wp-content/uploads/Orderman_Pulse_ST20ST30-DE-1.pdf)
 
 ### Funktionen für die Kassenverwaltung (automatisiert)
-| Funktion | Beschreibung
-|-|-
-| Revisionssicherheit | Kassenbons müssen gespeichert werden (GoBD konform)
-| Tagesabschluss-Funktion | Mitarbeiter macht Schichtende inkl. Zählung
-| Produktfilter / Schnellsuche | Für Bedienung mit vielen Produkten
-| Möglichkeit Preise direkt einzugeben | Für Sonderaktionen o.ä.
-| Vorbestellungen | Kunden können vor Ort abholen
-| Mehrwertsteuer korrekt anzeigen | Unterschiedlich je nach Produkt (z. B. 7 %/19 %)
-| Allergenanzeige / Inhaltsstoffe abrufbar | Per QR-Code auf Bon
+- Login und Logout durch RFID Chip an der Kasse
+- Revisionssicherheit --> Kassenbons müssen gespeichert werden (GoBD konform)
+- Tagesabschluss-Funktion --> Mitarbeiter macht Schichtende inkl. Zählung
+- Produktfilter / Schnellsuche --> Für Bedienung mit vielen Produkten (siehe Zeichnung)
+- Manuelle Produkt Suche über verschiedene Kategorien 
+
 
 ### Funktionen für die Verkäufer/in
 - Produktfilter / Schnellsuche --> Für Bedienung mit vielen Produkten
@@ -35,8 +32,9 @@
 ## Informationen die vom System benötigt werden
 |Datenquelle | Art der Daten | Beschreibung
 |-|-|-
-|Produktdaten | Name, Preis, Steuersatz, Allergene | Für Auswahl und Anzeige auf dem Terminal
-|Kundendaten | Kunden-ID, Vorbestellung, Rabatt/Gutscheine | B2B, Vorbestellungen
+|Produktdaten | Name, Preis, Steuersatz, Allergene, Artikelnummer, Kategorie | Für Auswahl und Anzeige auf dem Terminal
+|Kundendaten | Kunden-ID | B2B
+|Vorbestellungsdaten | Kunden-ID | Alle Infos zu Vorbestellungen identifiziert über eine Kunden ID
 |Mitarbeiterdaten | Schicht-Zuordnung, Berechtigung | Für Zugangssteuerung zur Kasse
 |Zahlungsmethoden | Erlaubte Optionen | z. B. Bar, Girocard, Kreditkarte, Apple Pay, etc. 
 
@@ -44,6 +42,7 @@
 |Datenart | Beschreibung
 |-|-
 |Zahlungsvorgänge | Typ, Betrag, Zahlungsanbieter-Referenz (bei Karte)
+|Produktdaten| Anzahl, Artikelnummer, Kategorie
 |Kundenfeedback / Reklamation | Kommentar, Grund, bezogenes Produkt
 |Kassenabschluss / Tagesabschluss | Summe Bar / Karte, Differenz
 |Mitarbeiter-Erfassung | Login / Logout-Zeitpunkt, Kassen-ID
