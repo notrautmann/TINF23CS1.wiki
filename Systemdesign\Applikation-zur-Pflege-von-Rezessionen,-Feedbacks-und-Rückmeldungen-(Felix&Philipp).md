@@ -37,7 +37,7 @@
 ## Verknüpfung mit anderen Systemkomponenten
 - Applikation zur Pflege von Kundenbestellungen (B2B und Endkunden)
 - Datenbank
-- (Kundenpanel, Tablet iwas???)
+- Kundentablet (so nen Standgedöns im Verkaufsraum)
 ### Kaufenden-/Verkaufendenansicht(*innen)
 ![image](https://github.com/user-attachments/assets/cab16d71-7fd0-40de-a1ad-33bf9035856a)
 (Man bilde sich ein die Emojlys täten nicht alle gleich schauen)
