@@ -32,7 +32,7 @@
 
 ### Anwendung muss
 
-* Relevante Bestellungen aus der Datenbank laden können (Fokus auf den Bestellungen, die als nächstes ausgeliefert werden müssen)
+* Relevante Bestellungen aus der Datenbank laden können (nur Bestellungen laden, die noch ausgeliefert werden müssen)
 * Bestellungen sortieren können (Name des Kunden, Lieferdatum, weitere Eigenschaften einer Bestellung)
 * Bestellungen vereinfacht anzeigen können (zusammenfassende Übersicht der Bestellung _siehe Mock-UI_)
 
