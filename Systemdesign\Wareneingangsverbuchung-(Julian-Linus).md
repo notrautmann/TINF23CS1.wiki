@@ -12,6 +12,7 @@
 
 ### Extern
 * Bluetooth Barcode Scanner 150€ https://www.barcodescanner.de/Barcodescanner-Casper-BCS200/101528
+    * günstigster gefundener kabelloser Barcode Scanner
 * Computer mit Tastatur (IT-Dienstleister)
 
 ## UI Funktionen
