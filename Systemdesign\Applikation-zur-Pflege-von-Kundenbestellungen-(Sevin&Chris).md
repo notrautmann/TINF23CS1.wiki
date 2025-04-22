@@ -59,7 +59,7 @@
 * Art des Kunden
 * Filiale der Abholung
 * Abholdatum und -zeit der Bestellung
-* Serienmuster (-> Wiederkehrende Bestellungen)
+* Serienmuster (-> Wiederkehrende Bestellungen, bei B2B Kunden)
 * Bestellte Produkte und Anzahlen
 * Anmerkungen zu Bestellungen
 
