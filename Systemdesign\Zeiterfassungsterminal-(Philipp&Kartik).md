@@ -1,6 +1,6 @@
 ### Hardware nötig
-RFID-Terminal
-RFID-Karten
+* RFID-Terminal (https://www.amazon.de/Neuftech-Reader-Kartenleseger%C3%A4t-Kartenleser-Kontaktlos/dp/B018OYOR3E?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A1OF8IFZNB6IFO billig, einfach zu impelemtieren)
+* RFID-Karten (https://amzn.eu/d/1mrza1U billig, einfach)
 
 ### Frontend
 * NFC Scanner mit Bildschirm zur Anzeige einer Nachricht beim Scannen bzw. zum Bestätigen
