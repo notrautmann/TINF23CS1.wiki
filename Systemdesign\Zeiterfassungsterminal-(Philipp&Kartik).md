@@ -24,5 +24,11 @@
 
 ![zeiterfassung](https://github.com/user-attachments/assets/388b05a9-401a-46da-987a-875cd1607774)
 
+### Alternativen für das Frontend
+#### QR-Codes
+* Mitarbeiter haben personalisierten QR-Code auf ihren Smartphones, den sie an einem Tablet scannen lassen können
+* Tablet scannt über Selfie-Kamera und gibt über Bildschirm Rückmeldung)
 
+#### Biometrie
+* Mitarbeiter nutzen Fingerabdruck statt Badge, allerdings Datenschutzrechtlich komplex und hohe Anschaffungskosten der Hardware 
 
