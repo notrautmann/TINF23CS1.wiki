@@ -1,7 +1,12 @@
+### Hardware nötig
+RFID-Terminal
+RFID-Karten
+
 ### Frontend
 * NFC Scanner mit Bildschirm zur Anzeige einer Nachricht beim Scannen bzw. zum Bestätigen
 * Mitarbeiter checked sich mit Badge ein und aus
 * (optional: screen der heutige Arbeitszeit anzeigt)
+* login via RFID da schnell und einfach
 
 ### Backend
 #### Zeitnehmer Software
