@@ -3,7 +3,7 @@
 ***
 
 ## Preview
-![dbmodel](https://github.com/user-attachments/assets/d427085e-f149-48f8-ae18-e8b3038d88c2)
+![dbmodel](https://github.com/user-attachments/assets/2d105384-3f68-418e-a284-d76ff1ae34d7)
 
 ***
 
@@ -265,24 +265,26 @@ Enum order_status {
 
 Table customer_orders {
   id int [pk, increment]
-  order_number varchar
+  order_number varchar unique
   customer_id int [ref: > customers.id]
+  customer_name varchar  //in case customer doesn't have DB entry
   branch_id int [ref: > branches.id]
   order_datetime timestamp
   desired_datetime timestamp
+  serial text  //RFC 5545 string
+  serial_end timestamp
   status order_status
   total_amount numeric(12,2)
   payment_status varchar(20)
-  created_at timestamp
-  updated_at timestamp
+  comment text
 }
 
 Table customer_order_items {
   id int [pk, increment]
   order_id int [ref: > customer_orders.id]
   product_id int [ref: > products.id]
-  qty numeric(12,3)
-  unit_price numeric(12,2)
+  quantity int
+  unit_price numeric(12,2)  //might be different from the regular product price, esp. for B2B
   tax_code_id int [ref: > tax_codes.id]
 }
 
