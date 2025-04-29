@@ -17,6 +17,7 @@ Dieses Dokument beschreibt das Design für die Änderungsnachverfolgung und das 
 ## 4. Zu loggende Daten
 - Änderungen an Datenbankstruktur (neue Tabellen, Spalten)
 - Aktionen die Admin Zugriff auf Systemkomponenten benötigen
+- Änderung an Mitarbeiter Daten und Finanzdaten
 
 
 #### Beispiel-Eintrag
