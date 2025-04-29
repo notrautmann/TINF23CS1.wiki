@@ -19,7 +19,7 @@ Dieses Dokument beschreibt das Design für die Änderungsnachverfolgung (Audit T
   "timestamp":"2025-04-29T14:23:05Z",
   "level":"INFO",
   "service":"user-service",
-  "trace_id":"abcd-1234-efgh-5678",
+  "id":"abcd-1234-efgh-5678",
   "user_id":"user-9876",
   "message":"User login successful",
   "context":{"ip":"203.0.113.5","auth_method":"oauth2"}
