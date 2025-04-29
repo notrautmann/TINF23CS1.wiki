@@ -14,12 +14,14 @@ Dieses Dokument beschreibt das Design für die Änderungsnachverfolgung (Audit T
 
 
 #### Beispiel-Eintrag
+
+
 ```json
 {
   "timestamp":"2025-04-29T14:23:05Z",
-  "service":"user-service",
+  "service":"database-service",
   "id":"abcd-1234-efgh-5678",
   "user_id":"user-9876",
-  "message":"User login successful",
-  "context":{"ip":"203.0.113.5","auth_method":"oauth2"}
+  "message":"Neuer Mitarbeiter",
+  "context":{"edited table Employees": "{"Günther", 45, "Bäcker", 1.000.000}"}
 }
