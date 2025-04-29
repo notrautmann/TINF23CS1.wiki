@@ -4,7 +4,7 @@
 ## Die Kasse
 ### Was muss vorhanden sein (Hardware)
 - Gerät für die Kassierer um Preise einzugeben / Produkte auszuwählen und somit den Bezahlprozess zu starten
--> [Orderman Kassensystem mit allen optionalen Sachen bitti](https://orderman.com/wp-content/uploads/Orderman-Magellan-Product-Sheet-v2-DEUTSCH-1.pdf)
+-> [Orderman Kassensystem](https://orderman.com/wp-content/uploads/Orderman-Magellan-Product-Sheet-v2-DEUTSCH-1.pdf)
 - (Gerät für die Bargeldlose Zahlung verbunden via USB mit dem Kassenterminal) -> im Kassensystem enthalten
 - Kasse mit Bargeld zum aufnehmen und wechseln von Bargeld
 - (Anzeige für den Kunden zur Darstellung des Preises (Bei Kartenzahlung, diese Info auch auf dem Kartenlesegerät)) -> im Kassensystem enthalten 
@@ -20,7 +20,7 @@
 
 ### Funktionen für die Verkäufer/in
 - Produktfilter / Schnellsuche --> Für Bedienung mit vielen Produkten
-- Möglichkeit Preise direkt einzugeben --> 
+- Möglichkeit Preise direkt einzugeben
 - Vorbestellungen verwalten --> Vorbestellungen ins System aufnehmen, abhaken wenn abgeholt
 - Kundenfeedback Funktion --> Mitarbeiter muss Feedback ins System laden
 
