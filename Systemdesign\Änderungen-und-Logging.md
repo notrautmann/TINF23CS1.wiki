@@ -23,7 +23,7 @@ Dieses Dokument beschreibt das Design für die Änderungsnachverfolgung und das 
 - **Struktur**: JSON-Format für einfache Verarbeitung.  
 - **Mindestfelder**:  
   - `timestamp`: ISO 8601  
-  - `level`: Log-Level  
+  - `level`: Log-Level  (Debug, Info, Warn, Error, Fatal)
   - `service`: Name der Anwendung/Komponente  
   - `id` / `span_id`: Für verteiltes Tracing  
   - `user_id`: Optional, wenn verfügbar  
@@ -37,7 +37,7 @@ Dieses Dokument beschreibt das Design für die Änderungsnachverfolgung und das 
 ```json
 {
   "timestamp":"2025-04-29T14:23:05Z",
-  "level":"Error",
+  "level":"Info",
   "service":"database-service",
   "id":"abcd-1234-efgh-5678",
   "user_id":"user-9876",
