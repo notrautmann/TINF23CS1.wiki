@@ -18,6 +18,7 @@ Dieses Dokument beschreibt das Design für die Änderungsnachverfolgung und das 
 - Änderungen an Datenbankstruktur (neue Tabellen, Spalten)
 - Aktionen die Admin Zugriff auf Systemkomponenten benötigen
 - Änderung an Mitarbeiter Daten und Finanzdaten
+- einzelne Komponenten können zusötzlich loggen (Was genau entscheidet der Entwickler der Komponente)
 
 ## 5. Log-Format
 - **Struktur**: JSON-Format für einfache Verarbeitung.  
