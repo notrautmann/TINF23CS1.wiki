@@ -42,7 +42,7 @@
 |Datenart | Beschreibung
 |-|-
 |Zahlungsvorgänge | Typ, Betrag, Zahlungsanbieter-Referenz (bei Karte)
-|Produktdaten| Anzahl, Artikelnummer, Kategorie
+|Produktdaten| Anzahl, Artikelnummer, Kategorie von verkauften Produkten
 |Kundenfeedback / Reklamation | Kommentar, Grund, bezogenes Produkt
 |Kassenabschluss / Tagesabschluss | Summe Bar / Karte, Differenz
 |Mitarbeiter-Erfassung | Login / Logout-Zeitpunkt, Kassen-ID
