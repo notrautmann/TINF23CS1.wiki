@@ -1,5 +1,4 @@
-
-​# Benutzer und Rechte
+​# Benutzer und Rechte 
 
 ## Daten
 - Benutzername
@@ -13,7 +12,7 @@
 - 2FA (Authentificator) für Admin-Zugriffe wie Änderungen
 
 ### Sessions
-- zeitlich begrenzte Anmeldungen (z.B. am Kassenterminal mit notwendiger Neuanmeldung nach x Minuten)
+- Zeitlich begrenzte Anmeldungen (z.B. am Kassenterminal mit notwendiger Neuanmeldung nach x Minuten)
 
 ## Rollen & Rechte
 - **Systemadministrator**
@@ -26,12 +25,13 @@
 - **Bäcker**
   - Zugriff auf Produktionsplanung
   - Produktionsrückmeldungen
-  - Rezeptansicht
+  - Verwaltung von Rezepten, Zutaten, Lager
 - **Bäckereibesitzer**
   - Einsicht in Berichte
   - Finanzübersicht
-  - Steuerung Filialmanagement und Preise
+  - Steuerung Filialmanagement (Produkte, Lieferanten, Mitarbeiter) und Preise
+  - Lesezugriff auf alles andere
 - **Verkäufer**
   - Kassenbedienung
-  - Kundenservice
+  - Kundenservice/-bestellungen
   - Einsicht Lagerstände in Filiale
