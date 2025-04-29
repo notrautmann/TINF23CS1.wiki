@@ -14,7 +14,9 @@ Dieses Dokument beschreibt das Design für die Änderungsnachverfolgung und das 
 - Zentrale Datenbank mit Dokumenten Speicher
 - Kommunikation mit Anwendung zur Stammdatenpflege
 
-
+## 4. Zu loggende Daten
+- Änderungen an Datenbankstruktur (neue Tabellen, Spalten)
+- Aktionen die Admin Zugriff auf Systemkomponenten benötigen
 
 
 #### Beispiel-Eintrag
