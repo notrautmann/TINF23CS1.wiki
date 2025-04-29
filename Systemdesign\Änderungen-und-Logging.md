@@ -1,7 +1,7 @@
 # Änderungen und Logging
 
 ## 1. Einleitung
-Dieses Dokument beschreibt das Design für die Änderungsnachverfolgung (Audit Trail) und das Logging in unserem System. Ziel ist es, Änderungen nachvollziehbar und auswertbar zu machen, ohne unnötige Daten zu sammeln (Datensparsamkeit). Gleichzeitig soll das Logging standardisiert, kontextreich und datenschutzkonform erfolgen.
+Dieses Dokument beschreibt das Design für die Änderungsnachverfolgung und das Logging in unserem System. Ziel ist es, Änderungen nachvollziehbar und auswertbar zu machen, ohne unnötige Daten zu sammeln. Gleichzeitig soll das Logging standardisiert und kontextreich erfolgen.
 
 ## 2. Anforderungen
 - **Nachvollziehbarkeit**: Jede Änderung muss zeitlich, inhaltlich und ursächlich nachvollziehbar sein.  
@@ -9,6 +9,10 @@ Dieses Dokument beschreibt das Design für die Änderungsnachverfolgung (Audit T
 - **Standardisierung**: Einheitliche Formate und Prozesse für Änderungen und Logs.  
 - **Auswertbarkeit**: Einfaches Erstellen von Berichten, Dashboards und Alerts.  
 
+## 3. Architektur
+- logging Komponente in existierenden Services
+- Zentrale Datenbank mit Document Storage
+-
 
 
 
