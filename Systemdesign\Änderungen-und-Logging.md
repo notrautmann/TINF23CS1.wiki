@@ -23,5 +23,5 @@ Dieses Dokument beschreibt das Design für die Änderungsnachverfolgung (Audit T
   "id":"abcd-1234-efgh-5678",
   "user_id":"user-9876",
   "message":"Neuer Mitarbeiter",
-  "context":{"edited table Employees": "{"Günther", "45", "Bäcker", "1.000.000"}"}
+  "context":{"edited table Employees": ["Günther", "45", "Bäcker", "1.000.000"]}
 }
