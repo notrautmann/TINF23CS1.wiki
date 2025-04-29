@@ -11,8 +11,8 @@ Dieses Dokument beschreibt das Design für die Änderungsnachverfolgung und das 
 
 ## 3. Architektur
 - logging Komponente in existierenden Services
-- Zentrale Datenbank mit Document Storage
--
+- Zentrale Datenbank mit Dokumenten Speicher
+- Kommunikation mit Anwendung zur Stammdatenpflege
 
 
 
