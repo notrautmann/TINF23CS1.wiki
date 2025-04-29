@@ -19,6 +19,17 @@ Dieses Dokument beschreibt das Design für die Änderungsnachverfolgung und das 
 - Aktionen die Admin Zugriff auf Systemkomponenten benötigen
 - Änderung an Mitarbeiter Daten und Finanzdaten
 
+## 5. Log-Format
+- **Struktur**: JSON-Format für einfache Verarbeitung.  
+- **Mindestfelder**:  
+  - `timestamp`: ISO 8601  
+  - `level`: Log-Level  
+  - `service`: Name der Anwendung/Komponente  
+  - `id` / `span_id`: Für verteiltes Tracing  
+  - `user_id`: Optional, wenn verfügbar  
+  - `message`: Freitextnachricht  
+  - `context`: JSON-Objekt mit zusätzlichen Attributen
+
 
 #### Beispiel-Eintrag
 
@@ -26,6 +37,7 @@ Dieses Dokument beschreibt das Design für die Änderungsnachverfolgung und das 
 ```json
 {
   "timestamp":"2025-04-29T14:23:05Z",
+  "level":"Error",
   "service":"database-service",
   "id":"abcd-1234-efgh-5678",
   "user_id":"user-9876",
