@@ -1,5 +1,4 @@
 ​# Benutzer und Rechte 
-
 ## Daten
 - Benutzername
 - Vor- und Nachname
@@ -12,7 +11,7 @@
 - 2FA (Authentificator) für Admin-Zugriffe wie Änderungen
 
 ### Sessions
-- Zeitlich begrenzte Anmeldungen (z.B. am Kassenterminal mit notwendiger Neuanmeldung nach x Minuten)
+- zeitlich begrenzte Anmeldungen (z.B. am Kassenterminal mit notwendiger Neuanmeldung nach x Minuten)
 
 ## Rollen & Rechte
 - **Systemadministrator**
