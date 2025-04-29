@@ -41,11 +41,11 @@
 
 | Rolle  | Rechte |
 | ------------- | ------------- |
-| Bäckereibesitzer  | Vollzugriff auf alle Funktionen und Daten  |
-| Kassierer  | Erstellung von Kundenabrechnungen  |
-| Steuerberater  | Lesezugriff auf Rechnungsdaten oder Rechte zum exportieren der Rechnungen  |
-| Systemadministrator  | Zugriff für mögliche Systemwartungen  |
-| Entwickler  | Zugriff für Wartungsarbeiten und Erweiterungsarbeiten an dem Modul  |
+| [Bäckereibesitzer](https://github.com/notrautmann/TINF23CS1/wiki/Persona%5CThomas-Becker-(B%C3%A4ckereibesitzer))  | Vollzugriff auf alle Funktionen und Daten  |
+| [Kassierer](https://github.com/notrautmann/TINF23CS1/wiki/Persona%5CGiselinde-M%C3%BCller-(Kassiererin))  | Erstellung von Kundenabrechnungen  |
+| [Steuerberater](https://github.com/notrautmann/TINF23CS1/wiki/Persona%5CJustus-Weber-(Steuerberater))  | Lesezugriff auf Rechnungsdaten oder Rechte zum exportieren der Rechnungen  |
+| [Systemadministrator](https://github.com/notrautmann/TINF23CS1/wiki/Persona%5CKing-Julien-(Systemadministrator))  | Zugriff für mögliche Systemwartungen  |
+| [Entwickler](https://github.com/notrautmann/TINF23CS1/wiki/Persona%5CDaniel-Weber-(Entwickler))  | Zugriff für Wartungsarbeiten und Erweiterungsarbeiten an dem Modul  |
 
 # UI/UX Mockup
 Rechnungsübersicht
@@ -61,6 +61,6 @@ Tagesabschluss Ansicht
 |:-----------------|:--------------|:-----------------|
 | [Kassenterminal](https://github.com/notrautmann/TINF23CS1/wiki/Systemdesign%5CKassenterminal-inkl.-Kartenzahlungsterminal-%E2%80%90-inkl.-Kassenbon%E2%80%90Drucker-(Matthis&Florian)) | Übertragung der Verkaufsdaten zur Rechnungserstellung | Verkäufe werden automatisch an das Rechnungsmodul übergeben. |
 | Rechnungsgenerierung | Nutzung der Kassendaten und Bestellungen | Rechnungen werden auf Basis der Verkaufs- und Bestelldaten erstellt. |
-| Stammdatenpflege | Import und Synchronisierung von Kunden- und Produktdaten | Stammdaten (Kunden, Produkte) werden zentral gepflegt und bei Änderungen aktualisiert. |
+| [Stammdatenpflege](https://github.com/notrautmann/TINF23CS1/wiki/Systemdesign%5CApplikation-der-Stammdatenpflege-(Paul-&-Tim)) | Import und Synchronisierung von Kunden- und Produktdaten | Stammdaten (Kunden, Produkte) werden zentral gepflegt und bei Änderungen aktualisiert. |
 | [Kundenbestellungen](https://github.com/notrautmann/TINF23CS1/wiki/Systemdesign%5CApplikation-zur-Pflege-von-Kundenbestellungen-(Sevin&Chris)) | Rechnungserstellung und Bestellungsverwaltung | Vorbestellungen führen automatisch zu Rechnungen und werden im System verwaltet. |
 | [Workflow zum Import von Eingangs-Rechnungen](https://github.com/notrautmann/TINF23CS1/wiki/Systemdesign%5CApplikation-oder-autom.-Workflow-zum-Import-von-Eingangs%E2%80%90Rechnungen-(E%E2%80%90Rechnung-ber%C3%BCcksichtigen)-(Max&Manuel)) | Abgleich ausgestellter und eingegangener Rechnungen, Synchronisation von Zahlungen | Rechnungen werden abgeglichen und Zahlungsstatus wird automatisch aktualisiert. |
