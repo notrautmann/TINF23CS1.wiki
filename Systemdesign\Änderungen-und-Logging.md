@@ -26,7 +26,7 @@ Dieses Dokument beschreibt das Design für die Änderungsnachverfolgung und das 
   - `timestamp`: ISO 8601  
   - `level`: Log-Level  (Debug, Info, Warn, Error, Fatal)
   - `service`: Name der Anwendung/Komponente  
-  - `id` / `span_id`: Für verteiltes Tracing  
+  - `id`: Identifikator 
   - `user_id`: Optional, wenn verfügbar  
   - `message`: Freitextnachricht  
   - `context`: JSON-Objekt mit zusätzlichen Attributen
