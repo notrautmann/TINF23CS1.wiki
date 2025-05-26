@@ -26,6 +26,6 @@ def add(a, b):
 
 ## Inline Kommentare
 - Nur wenn der Zweck des Abschnitts von anderen beziehungsweise nicht eingearbeiteten Personen nicht eindeutig erkennbar ist
-- Erläutern, warum etwas gemacht wird nicht einfach nur was gemacht wird
+- Es soll erläutert werden, warum etwas gemacht wird und nicht nur was gemacht wird
 - Alten Code löschen , anstatt einfach auszukommentieren
 - Bei "TODO", "FIXME" Kommentaren eine Referenz in ein externes Planungstool erstellen
