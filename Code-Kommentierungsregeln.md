@@ -20,6 +20,8 @@ def add(a, b):
     return a + b
 ```
 
+## Inline Kommentare
+Nur wenn der Zweck des Abschnitts nicht eindeutig erkennbar ist. 
 
 ## Forbidden
 Code einfach auskommentieren statt zu löschen
