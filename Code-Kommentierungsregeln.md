@@ -64,5 +64,3 @@ def add(a, b):
 - It should be explained why something is done and not just what is done
 - Delete old code instead of simply commenting it 
 - For “TODO” and “FIXME” comments: create a reference in an external planning tool
-
-Translated with DeepL.com (free version)
