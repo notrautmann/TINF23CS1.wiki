@@ -53,6 +53,6 @@
 
 ### 9. Test Everything – Tests sind Teil des Codes
 
-* Testrichtlinien einhalten
+* [Testrichtlinien](https://github.com/notrautmann/TINF23CS1/wiki/Test%E2%80%90Framework-&-Code-Coverage) einhalten
 
 
