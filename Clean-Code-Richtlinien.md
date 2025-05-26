@@ -15,8 +15,9 @@
 * Namenskonventioneinhalten: Verb + Bezeichner `calculate_bill()`
 * Keine kryptischen Abkürzungen im Code.
 * Verwenden von Englisch im Code
-* Nutze Snake-Case für Variablen/Funktionen (`order_id`, `print_bill()`).
+* Nutze Snake-Case für Variablen/Funktionen/Dateien/Ordner (`order_id`, `print_bill()`).
 * Nutze Pascal-Case für Klassen (`DbConnection`)
+* Nutze Screaming Case für Konstanten (`STATUS_COMPLETE`)
 
 ### 5. Short and Focused – Funktionen klein halten
 * Eine Funktion sollte **möglichst maximal 20 Zeilen** lang sein.
