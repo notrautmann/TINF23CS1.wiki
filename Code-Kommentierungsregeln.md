@@ -3,7 +3,7 @@
 Generell gilt:
 
 1) Kommentare nur wenn sinnvoll, hilfreich, nötig und klar.
-2) Kommentare alle auf Englisch
+2) Alle Kommentare müssen auf Englisch formuliert werden
 ### Header
 Referenziert: [PEP 257](https://peps.python.org/pep-0257/)
 
@@ -37,7 +37,7 @@ def add(a, b):
 In general:
 
 1) Comments only if useful, helpful, necessary and clear.
-2) Comments all in English
+2) Comments must be written in english
 ### Header
 Referenced: [PEP 257](https://peps.python.org/pep-0257/)
 
