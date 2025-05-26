@@ -16,6 +16,7 @@
 * Keine kryptischen Abkürzungen im Code.
 * Verwenden von Englisch im Code
 * Nutze Snake-Case für Variablen/Funktionen (`order_id`, `print_bill()`).
+* Nutze Camel-Case für Klassen (`DBConnection`)
 
 ### 5. Short and Focused – Funktionen klein halten
 * Eine Funktion sollte **möglichst maximal 20 Zeilen** lang sein.
