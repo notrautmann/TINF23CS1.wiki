@@ -1,4 +1,4 @@
-Clean Code Richtlinien wurden berücksichtigt  
+[Clean-Code-Richtlinien](https://github.com/notrautmann/TINF23CS1/wiki/Clean-Code-Richtlinien) wurden berücksichtigt  
 Sämtliche Tests wurden erfolgreich durchlaufen  
 Neue Methoden wurden mit neuen Tests versehen (Code Coverage 70%)  
 Code Kommentierungsregeln wurden eingehalten (sinnvolle Kommentierung)  
