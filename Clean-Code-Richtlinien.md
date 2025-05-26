@@ -55,4 +55,5 @@
 
 * [Testrichtlinien](https://github.com/notrautmann/TINF23CS1/wiki/Test%E2%80%90Framework-&-Code-Coverage) einhalten
 
-
+### 10. Kommentiere sinvoll
+* [Kommentierungsregeln](https://github.com/notrautmann/TINF23CS1/wiki/Code-Kommentierungsregeln) einhalten
