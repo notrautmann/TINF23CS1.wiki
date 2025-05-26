@@ -1,0 +1,9 @@
+Clean Code Richtlinien wurden berücksichtigt
+Sämtliche Tests wurden erfolgreich durchlaufen
+Neue Methoden wurden mit neuen Tests versehen (Code Coverage 70%)
+Code Kommentierungsregeln wurden eingehalten (sinnvolle Kommentierung)
+Alle Akzeptanzkriterien des zugrundeliegenden Issues wurden erfüllt
+Doku: 
+1) Alle API Endpunkte sind *fachlich* dokumentiert
+2) Änderungen am UI, Prozessen oder dem technischen Setup sind dokumentiert
+3) Entwicklungsumgebungsänderungen, Pakete oder Plugins sind dokumentiert
