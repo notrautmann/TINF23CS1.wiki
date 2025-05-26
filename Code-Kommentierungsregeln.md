@@ -1,8 +1,8 @@
 # Code Kommentierungsregeln
 Generell gilt:
 
-Kommentare nur wenn sinnvoll, hilfreich, nötig und klar.
-
+1) Kommentare nur wenn sinnvoll, hilfreich, nötig und klar.
+2) Kommentare alle auf Englisch
 ## Header
 Referenziert: [PEP 257](https://peps.python.org/pep-0257/)
 
