@@ -1,2 +1,1 @@
-Framework: pytest
-code coverage: 0%
+Framework: pytest 
