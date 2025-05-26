@@ -1,7 +1,7 @@
-### 1. KISS - Keep it stupid an simple
+### 1. KISS - Keep It Stupid And Simple
 * Stets die einfachste Lösung für ein Problem suchen oder nutzen
 
-### 2. DRY - Don't repeat yourself
+### 2. DRY - Don't Repeat Yourself
 * Wiederholung von Software-Mustern reduzieren
 * Ersetzung durch Abstraktion
 
