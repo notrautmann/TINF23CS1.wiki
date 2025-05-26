@@ -1,16 +1,16 @@
-### KISS - Keep it stupid an simple
-stets die einfachste Lösung für ein Problem suchen oder nutzen
+### 1. KISS - Keep it stupid an simple
+* Stets die einfachste Lösung für ein Problem suchen oder nutzen
 
-### DRY - Don't repeat yourself
-Wiederholung von Software-Mustern reduzieren
-Ersetzung durch Abstraktion
+### 2. DRY - Don't repeat yourself
+* Wiederholung von Software-Mustern reduzieren
+* Ersetzung durch Abstraktion
 
-### SRP – Single Responsibility Principle
+### 3. SRP – Single Responsibility Principle
 
 * Jede Funktion, Klasse und jedes Modul soll **genau eine Aufgabe** haben.
 * Trenne z. B. Datenverarbeitung, Datenbankzugriff und UI voneinander.
 
-### Meaningful Names – Sag, was du meinst
+### 4. Meaningful Names – Sag, was du meinst
 
 * Verwende sprechende Bezeichner:
   * Schlechte Beispiele: `x`, `data`, `tmp`
@@ -18,7 +18,7 @@ Ersetzung durch Abstraktion
 * Keine kryptischen Abkürzungen oder gemischte Sprachen im Code.
 * Nutze Snake-Case für Variablen/Funktionen (`bestell_id`, `drucke_rechnung()`).
 
-### Short and Focused – Funktionen klein halten
+### 5. Short and Focused – Funktionen klein halten
 * Eine Funktion sollte **möglichst maximal 20 Zeilen** lang sein.
 * Eine Funktion = eine Aufgabe = ein Abstraktionsniveau.
 
