@@ -1,7 +1,7 @@
-[Clean-Code-Richtlinien](https://github.com/notrautmann/TINF23CS1/wiki/Clean-Code-Richtlinien) wurden berücksichtigt  
+Reihe 3 - [Clean-Code-Richtlinien](https://github.com/notrautmann/TINF23CS1/wiki/Clean-Code-Richtlinien) wurden berücksichtigt  
 Sämtliche Tests wurden erfolgreich durchlaufen  
-Neue Methoden wurden mit neuen Tests versehen (Code Coverage 70%)  
-Code Kommentierungsregeln wurden eingehalten (sinnvolle Kommentierung)  
+Reihe 2 - Neue Methoden wurden mit neuen [Tests](https://github.com/notrautmann/TINF23CS1/wiki/Test%E2%80%90Framework-&-Code-Coverage) versehen (Code Coverage 70%)  
+Reihe 1 - [Code Kommentierungsregeln](https://github.com/notrautmann/TINF23CS1/wiki/Code-Kommentierungsregeln) wurden eingehalten (sinnvolle Kommentierung)  
 Alle Akzeptanzkriterien des zugrundeliegenden Issues wurden erfüllt  
 
 **Doku:** 
