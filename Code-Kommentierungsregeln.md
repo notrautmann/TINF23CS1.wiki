@@ -31,6 +31,8 @@ def add(a, b):
 - Alten Code löschen , anstatt einfach auszukommentieren
 - Bei "TODO", "FIXME" Kommentaren eine Referenz in ein externes Planungstool erstellen
 
+***
+
 ## English
 In general:
 
