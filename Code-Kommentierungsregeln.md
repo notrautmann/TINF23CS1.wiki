@@ -4,3 +4,18 @@
 
 Jede Datei, Klasse und Funktion sollte zuerst eine kurze Beschreibung haben, die zusammenfasst, wofür sie da ist, welche Parameter übergeben werden müssen und was zurückgegeben wird.
 
+### Beispiel
+def add(a, b):
+    """
+    Addiert zwei Zahlen.
+
+    Parameter:
+    a (int | float): Die erste Zahl.
+    b (int | float): Die zweite Zahl.
+
+    Rückgabe:
+    int | float: Die Summe von a und b.
+    """
+    return a + b
+
+## 
