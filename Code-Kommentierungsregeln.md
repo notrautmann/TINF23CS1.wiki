@@ -21,7 +21,7 @@ def add(a, b):
 ```
 
 ## Inline Kommentare
-Nur wenn der Zweck des Abschnitts nicht eindeutig erkennbar ist
-Erläutern, warum etwas gemacht wird nicht einfach nur was gemacht wird
-Alten Code löschen , anstatt einfach auszukommentieren
-Bei "TODO", "FIXME" Kommentaren eine Referenz in ein externes Planungstool erstellen
+- Nur wenn der Zweck des Abschnitts nicht eindeutig erkennbar ist
+- Erläutern, warum etwas gemacht wird nicht einfach nur was gemacht wird
+- Alten Code löschen , anstatt einfach auszukommentieren
+- Bei "TODO", "FIXME" Kommentaren eine Referenz in ein externes Planungstool erstellen
