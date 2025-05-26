@@ -7,4 +7,4 @@ Alle Akzeptanzkriterien des zugrundeliegenden Issues wurden erfüllt
 **Doku:** 
 1) Alle API Endpunkte sind *fachlich* dokumentiert
 2) Änderungen am UI, Prozessen oder dem technischen Setup sind dokumentiert
-3) Entwicklungsumgebungsänderungen, Pakete oder Plugins sind dokumentiert (im Changelog: Auto-Generiert aus PR)
+3) Entwicklungsumgebungsänderungen, Pakete (inkl. Lizenz) oder Plugins sind dokumentiert (im Changelog: Auto-Generiert aus PR)
