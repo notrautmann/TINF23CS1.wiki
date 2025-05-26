@@ -26,7 +26,7 @@
 * **Namensschema der Test-Funktionen**:
 
   * `test_{getestete_funktion}_{erwartetes_verhalten}`
-  * Beispiel: `test_login_falsches_passwort()`.
+  * Beispiel: `test_login_wrong_password()`.
 
 ### Anforderungen an Tests
 
