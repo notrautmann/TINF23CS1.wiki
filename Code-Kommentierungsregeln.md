@@ -12,16 +12,16 @@ Jede Datei, Klasse und Funktion sollte zuerst eine kurze Beschreibung haben, die
 #### Beispiel
 ```
 def add(a, b):
-    """
-    Addiert zwei Zahlen.
+    “"”
+    Adds two numbers.
 
-    Parameter:
-    a (int | float): Die erste Zahl.
-    b (int | float): Die zweite Zahl.
+    Parameters:
+    a (int | float): The first number.
+    b (int | float): The second number.
 
-    Rückgabe:
-    int | float: Die Summe von a und b.
-    """
+    Return:
+    int | float: The sum of a and b.
+    “"”
     return a + b
 ```
 
