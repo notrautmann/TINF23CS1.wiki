@@ -12,10 +12,10 @@
 
 ### 4. Meaningful Names – Sag, was du meinst
 
-* Namenskonventioneinhalten: Verb + Bezeichner `calculate_bill()`
+* Namenskonvention einhalten: Verb + Bezeichner `calculate_bill()`
 * Keine kryptischen Abkürzungen im Code.
 * Verwenden von Englisch im Code
-* Nutze Snake-Case für Variablen/Funktionen/Dateien/Ordner (`order_id`, `print_bill()`).
+* Nutze Snake-Case für Variablen/Funktionen/Dateien/Ordner (`order_id`, `print_bill()`, `connection.py`).
 * Nutze Pascal-Case für Klassen (`DbConnection`)
 * Nutze Screaming Case für Konstanten (`STATUS_COMPLETE`)
 
