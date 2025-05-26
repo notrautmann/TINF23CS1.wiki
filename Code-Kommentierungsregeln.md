@@ -1,4 +1,5 @@
 # Code Kommentierungsregeln
+Generell gilt:
 
 Kommentare nur wenn sinnvoll, hilfreich, nötig und klar.
 
