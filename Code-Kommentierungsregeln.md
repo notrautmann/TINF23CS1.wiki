@@ -26,10 +26,10 @@ def add(a, b):
 ```
 
 ### Inline Kommentare
-- Nur wenn der Zweck des Abschnitts von anderen beziehungsweise nicht eingearbeiteten Personen nicht eindeutig erkennbar ist
+- Nur wenn der Zweck des Abschnitts von anderen Entwicklern beziehungsweise neuen Personen nicht eindeutig erkennbar ist
 - Es soll erläutert werden, warum etwas gemacht wird und nicht nur was gemacht wird
 - Alten Code löschen , anstatt einfach auszukommentieren
-- Bei "TODO", "FIXME" Kommentaren eine Referenz in ein externes Planungstool erstellen
+- Bei "TODO" und "FIXME" Kommentaren eine Referenz in ein externes Planungstool erstellen
 
 ***
 
